@@ -6,7 +6,6 @@ on:
     - cron: '7 * * * *'
   workflow_dispatch:        # 支持手动触发
 
-# 同一时间只跑一个，避免并发写冲突
 concurrency:
   group: iptv-update
   cancel-in-progress: false
@@ -17,7 +16,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 55
 
     steps:
       - name: 拉取仓库
@@ -33,12 +32,14 @@ jobs:
           echo "curl: $(curl --version | head -1)"
           python -V
 
-      - name: 展开 302 并验证源
+      - name: 合并多源池并验证（国内线路优先）
         env:
-          WORKERS: '32'
+          WORKERS: '48'
           SEG_TIMEOUT: '8'
+          MAX_TRY_PER_CH: '4'
+          MAX_URIS: '3'
         run: |
-          python scripts/flatten.py
+          python scripts/flatten2.py
 
       - name: 显示结果
         run: |
@@ -46,15 +47,16 @@ jobs:
           cat stats.json
           echo
           echo "===== live.m3u 头部 ====="
-          head -20 live.m3u
+          head -10 live.m3u
           echo
           echo "频道数: $(grep -c '^#EXTINF' live.m3u)"
+          echo "JSON 条目: $(python -c "import json;print(len(json.load(open('channels.json'))))")"
 
       - name: 提交更新
         run: |
           git config user.name  'iptv-bot'
           git config user.email 'iptv-bot@users.noreply.github.com'
-          git add live.m3u lines.json stats.json
+          git add live.m3u channels.json stats.json
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
             exit 0

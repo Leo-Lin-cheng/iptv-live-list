@@ -1,3 +1,6 @@
 run_local.log
 __pycache__/
 *.pyc
+mirror_*.m3u
+check_mirrors.py
+run2.log
