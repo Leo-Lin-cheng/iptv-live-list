@@ -1,0 +1,1495 @@
+{
+ "CCTV1": [
+  "http://107.150.32.90:82/live/cctv1md.m3u8?jsbt=1796388798&jsbk=c361008fc4391b38cffa281254762415&from=zbdq6",
+  "http://204.12.241.18:82/live/cctv1md.m3u8?jsbt=1796388902&jsbk=7481f338d4ff394e718c0cc1b880c052&from=zbdq4"
+ ],
+ "CCTV2": [
+  "http://204.12.241.18:82/live/cctv2md.m3u8?jsbt=1796388861&jsbk=3cd00a725cb145a54e6d1e5129c3eb22&from=cdnwh89",
+  "http://192.187.115.106:82/live/cctv2md.m3u8?jsbt=1796388888&jsbk=b6470ce9c42487bf401576fe83025b79&from=zbdq7"
+ ],
+ "CCTV3": [
+  "http://173.208.212.130:82/live/mkt.m3u8?jsbt=1796389029&jsbk=598684b3e5e286d21865be4c7a93641b&app=tvzb0011",
+  "http://63.141.239.226:81/live/cctv3md.m3u8?tm=1796389038&key=d120547087857619fee841a244c1456a"
+ ],
+ "CCTV4": [
+  "http://204.12.230.74:88/applive/cctv4.m3u8?u=104.28.215.70&t=1796388883&k=7a315c3fd7f296c73e820588ae513325&a=cdnwh93",
+  "http://142.54.162.26:82/live/cctv4md.m3u8?jsbt=1796388799&jsbk=40fb9b813361eba1093be6f0d858c96f&from=zbdq6"
+ ],
+ "CCTV5": [
+  "http://204.12.230.74:88/applive/cctv5p.m3u8?u=104.28.215.70&t=1796388884&k=e231335eff129186c22958440d5e549d&a=cdnwh93",
+  "http://142.54.162.26:82/live/cctv5md.m3u8?jsbt=1796388799&jsbk=a33625847aa6e51f21fedf044ac7f306&from=zbdq6"
+ ],
+ "CCTV5+": [
+  "http://107.150.52.50:82/live/cctv5p.m3u8?jsbt=1796388799&jsbk=7e9654480c8781d0c374c43a44a6b290&from=zbdq6",
+  "http://69.197.146.178:88/applive/mkt.m3u8?u=120.87.243.59&t=1796388797&k=e2f7c6f2f173a682e3c55f08b045a57b&a=tvzb0006"
+ ],
+ "CCTV6": [
+  "http://107.150.32.90:82/live/cctv6md.m3u8?jsbt=1796388799&jsbk=3eea96c38e2613d6274fc444c044f033&from=zbdq6",
+  "http://142.54.162.186:88/applive/cctv6md.m3u8?u=104.28.215.70&t=1796388884&k=016deaa602690d13db2b872f70ae6bbc&a=cdnwh93"
+ ],
+ "CCTV7": [
+  "http://192.187.115.106:81/live/cctv7md.m3u8?tm=1796389038&key=9fdc99d4e81d11a1c8fd529bd94d5f5c",
+  "http://107.150.35.234:88/applive/mkt.m3u8?u=120.87.243.59&t=1796388890&k=e674fbfc1a5eec28d1519af6820556c2&a=tvzb0007"
+ ],
+ "CCTV8": [
+  "http://142.54.162.26:82/live/cctv8md.m3u8?jsbt=1796388799&jsbk=5760960f66d9228096e3f3023b0047af&from=zbdq6",
+  "http://192.187.115.106:81/live/cctv8md.m3u8?tm=1796389038&key=31ad49e8f141b2505ef9c9b5f4359a4a"
+ ],
+ "CCTV9": [
+  "http://107.150.35.234:88/applive/cctv9.m3u8?u=104.28.215.70&t=1796388799&k=c005f37497c88cc84d962a9facf61967&a=zbdq6",
+  "http://192.151.152.210:82/live/cctv9md.m3u8?jsbt=1796388884&jsbk=38d9df7e069ca581d52ad7c18e7f40e0&from=cdnwh93"
+ ],
+ "CCTV10": [
+  "http://107.150.35.234:88/applive/cctv10.m3u8?u=104.28.215.70&t=1796388797&k=f08d6aa17561fb55bd011bdb385bd1e8&a=zbdq6",
+  "http://63.141.239.226:81/live/cctv10md.m3u8?tm=1796389029&key=c93fe14fdbe980acfcd7f3d7531ce4d4"
+ ],
+ "CCTV11": [
+  "http://107.150.35.234:88/applive/cctv11.m3u8?u=104.28.215.70&t=1796388797&k=d91fb4a07a74dd0ad68ca05dfe660866&a=zbdq6",
+  "http://63.141.239.226:81/live/cctv11md.m3u8?tm=1796389029&key=0088e9b02e9532f6d82183bd35088cee"
+ ],
+ "CCTV12": [
+  "http://74.91.26.218:81/live/cctv12md.m3u8?tm=1796389029&key=9e6cd8d2c31221ddcfeb9db69a2b6949",
+  "http://107.150.35.234:88/applive/cctv12.m3u8?u=104.28.215.70&t=1796388797&k=3d515e7a131f4a7fd47a7f9e6019b2b2&a=zbdq6"
+ ],
+ "CCTV13": [
+  "http://69.197.146.146:82/live/cctv13.m3u8?jsbt=1796389015&jsbk=b7a26f7ae8a39ae996e74022a79c7fa8&from=zbdq5",
+  "http://192.187.123.50:81/live/cctv13.m3u8?tm=1796389029&key=848252311552cd7dc14bdac2f09d6efe"
+ ],
+ "CCTV14": [
+  "http://107.150.50.82:81/live/cctv14.m3u8?tm=1796389029&key=09c4aa6539c0918ab2737c5e11bf93da",
+  "http://107.150.35.234:88/applive/cctv14.m3u8?u=104.28.215.70&t=1796388798&k=b06080a6da05800d9dd1da16ee39e1d5&a=zbdq6"
+ ],
+ "CCTV15": [
+  "http://107.150.60.122:88/applive/cctv15.m3u8?u=104.28.215.70&t=1796388798&k=c89dd1e232f04e22a95578d1eb7a069c&a=zbdq6",
+  "http://204.12.230.74:88/applive/cctv15.m3u8?u=104.28.215.70&t=1796388881&k=7c96b9033a8b141f82ec042a7144dac7&a=cdnwh93"
+ ],
+ "CCTV16": [
+  "http://107.150.52.50:82/live/cctv16.m3u8?jsbt=1796388798&jsbk=657063c92e1d97a6cb68001138e2a7a0&from=zbdq6",
+  "http://204.12.207.154:88/applive/cctv16.m3u8?u=104.28.215.70&t=1796388861&k=0c68ba62e2d905e3fcc70ce78e8b6c45&a=cdnwh89"
+ ],
+ "CCTV17": [
+  "http://69.197.146.178:88/applive/byt.m3u8?u=120.87.243.59&t=1796388798&k=5070895902b8413591ddb0bf8daa5d93&a=tvzb0006",
+  "http://107.150.35.234:88/applive/mkt.m3u8?u=120.87.243.59&t=1796388888&k=5993815b8115c889cbecf8bf9cbc7f25&a=tvzb0007"
+ ],
+ "CCTV4K": [
+  "http://107.150.52.50:82/live/cctv4k.m3u8?jsbt=1796388799&jsbk=5bb56e1eaf8c98d9dd7e0802dbc3af27&from=zbdq6",
+  "http://104.152.211.45:8082/live/cctv4k-720p.m3u8?u=104.28.247.69&t=1796388790&k=77a53d76c08e7913c38f1e13171dafb5"
+ ],
+ "CCTV8K": [
+  "http://107.150.52.50:82/live/cctv8k.m3u8?jsbt=1796388799&jsbk=0ae8b5bd4b9280c7e5a8caf98bdf2b76&from=zbdq6",
+  "http://198.204.240.250:82/live/cctv8k.m3u8?jsbt=1796388889&jsbk=1aa11514c0b105b920b155ec3b207497&from=zbdq7"
+ ],
+ "湖南卫视": [
+  "http://69.197.146.146:82/live/hnws.m3u8?jsbt=1796389024&jsbk=21622883b7b1f4952ef2ce6c4d5099dd&from=zbdq5",
+  "http://107.150.39.250:82/live/hnws.m3u8?jsbt=1796388803&jsbk=ab090d3b898ff697dba3fbec9f631b75&from=zbdq6"
+ ],
+ "浙江卫视": [
+  "http://142.54.179.26:88/applive/zjws.m3u8?u=104.28.215.70&t=1796388806&k=78140d40f2d2b5840865895a7d14cbc7&a=zbdq6",
+  "http://198.204.228.218:88/applive/zjws.m3u8?u=104.28.215.70&t=1796388907&k=582927e77f0bcd3377ae41d27d6e9577&a=zbdq4"
+ ],
+ "江苏卫视": [
+  "http://142.54.179.26:88/applive/jsws.m3u8?u=104.28.215.70&t=1796388803&k=e02704ff2049cfcc99ed47779e8ead8e&a=zbdq6",
+  "http://198.204.228.218:88/applive/jsws.m3u8?u=104.28.215.70&t=1796388881&k=ceb72bb7cc5f2cd3748376f690e7bcbb&a=cdnwh89"
+ ],
+ "东方卫视": [
+  "http://142.54.179.26:88/applive/dfws.m3u8?u=104.28.215.70&t=1796388800&k=2e1662de1a00d6e19929277410049b98&a=zbdq6",
+  "http://192.151.150.154:88/applive/dfws.m3u8?u=104.28.215.70&t=1796388890&k=dfe0bc67c11fdeae60f069ea975ac76f&a=zbdq7"
+ ],
+ "北京卫视": [
+  "http://204.12.221.218:82/live/bjws.m3u8?jsbt=1796388909&jsbk=2b529ef007a1db78b54c519c3031a814&from=cdnwh90",
+  "http://69.30.254.58:82/live/bjws.m3u8?jsbt=1796388797&jsbk=1b79e4718f5c62c87db87969613d04da&from=zbdq6"
+ ],
+ "广东卫视": [
+  "http://208.110.86.66:82/live/gdws.m3u8?jsbt=1796389020&jsbk=645eb9a9780f15ca779e665080d59820&from=zbdq5",
+  "http://69.197.146.178:88/applive/105.m3u8?u=120.87.243.59&t=1796388801&k=8f83b46ee363be1648279d9ef4d5b110&a=tvzb0006"
+ ],
+ "深圳卫视": [
+  "http://142.54.179.26:88/applive/szws.m3u8?u=104.28.247.69&t=1796388805&k=1fd9815a7596229b025d88de5d8ab8fa&a=zbdq6",
+  "http://198.204.229.234:82/live/szws.m3u8?jsbt=1796388907&jsbk=0bfd8a8ffb6d85d624064e42ee3092c7&from=zbdq4"
+ ],
+ "安徽卫视": [
+  "http://204.12.221.218:82/live/ahws.m3u8?jsbt=1796388909&jsbk=e38c1980e55830767e1ca2f988ec1d12&from=cdnwh90",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "山东卫视": [
+  "http://107.150.35.234:88/applive/102.m3u8?u=120.87.243.59&t=1796388882&k=0ca28f4769c86653ccd4f7a24a5a94e2&a=cdnwh89",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "天津卫视": [
+  "http://69.30.242.162:82/live/tjws.m3u8?jsbt=1796388805&jsbk=96ab893fdef9f214ff55bb16709a3d81&from=zbdq6",
+  "http://204.12.242.162:82/live/tjws.m3u8?jsbt=1796388912&jsbk=54adee607f16a532e587940cb7def8dc&from=cdnwh90"
+ ],
+ "四川卫视": [
+  "http://107.150.55.138:88/applive/scws.m3u8?u=104.28.215.70&t=1796388804&k=608712ca6370805a3a2727f736644586&a=zbdq6",
+  "http://204.12.242.162:82/live/scws.m3u8?jsbt=1796388907&jsbk=fe12d173cbf21cdd88381fc3071fc3b5&from=zbdq4"
+ ],
+ "湖北卫视": [
+  "http://173.208.188.114:82/live/hbws.m3u8?jsbt=1796388802&jsbk=15129212ae7850aa15410399b62075c2&from=zbdq6",
+  "http://69.30.196.146:82/live/hbws.m3u8?jsbt=1796388894&jsbk=8e357a14c83a00035224f0d7c38d3302&from=zbdq7"
+ ],
+ "河南卫视": [
+  "https://www.catvod.com/backup.m3u8",
+  "http://61.136.172.236:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "辽宁卫视": [
+  "http://69.30.196.146:82/live/lnws.m3u8?jsbt=1796388803&jsbk=511a2997ede02b26818eb3f6bc1128cc&from=zbdq6",
+  "http://204.12.230.74:88/applive/lnws.m3u8?u=104.28.215.70&t=1796388911&k=c45c9764f5b0723197af4ec86d249580&a=cdnwh90"
+ ],
+ "黑龙江卫视": [
+  "https://www.catvod.com/backup.m3u8",
+  "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/chunks.m3u8"
+ ],
+ "陕西卫视": [
+  "http://192.187.126.162:82/live/snws.m3u8?jsbt=1796388902&jsbk=dd892a30e7395a5dcd6f9c1bd4c7c030&from=zbdq7",
+  "http://107.150.39.250:82/live/snws.m3u8?jsbt=1796388804&jsbk=c4e4c74a3774a7ae51f03863a3b1cbd0&from=zbdq6"
+ ],
+ "东南卫视": [
+  "http://198.204.240.250:82/live/dnws.m3u8?jsbt=1796388800&jsbk=f1db925b7f71077bcacf336e5ab07fb8&from=zbdq6",
+  "http://204.12.221.218:82/live/dnws.m3u8?jsbt=1796388909&jsbk=4af0aeb95af151aa427358ed1be43bfa&from=cdnwh90"
+ ],
+ "江西卫视": [
+  "http://69.30.251.138:88/applive/jxws.m3u8?u=104.28.215.70&t=1796388906&k=b90600f5ba8936f16324208077c9b02a&a=zbdq4",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "河北卫视": [
+  "https://www.catvod.com/backup.m3u8",
+  "http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8"
+ ],
+ "山西卫视": [
+  "http://204.12.207.154:88/applive/sxws.m3u8?u=104.28.215.70&t=1796388902&k=6a370f89cb61b708d3bdf9d595c5b48d&a=zbdq7",
+  "http://173.208.234.146:82/live/sxws.m3u8?jsbt=1796388804&jsbk=11db9cbc19846611c018873efd8bf86c&from=zbdq6"
+ ],
+ "云南卫视": [
+  "http://192.187.126.162:82/live/ynws.m3u8?jsbt=1796388902&jsbk=e65823e3180ce58c0dae32f5b5a92e8b&from=zbdq7",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "贵州卫视": [
+  "http://69.30.226.42:82/live/gzws.m3u8?jsbt=1796388802&jsbk=77412224e3fad5517592180d4e994a65&from=zbdq6",
+  "http://204.12.230.74:88/applive/gzws.m3u8?u=104.28.215.70&t=1796389276&k=5f9be5939a629c16f36548f98b74f7f2&a=cdnwh90"
+ ],
+ "广西卫视": [
+  "http://69.30.226.42:82/live/gxws.m3u8?jsbt=1796388801&jsbk=f6897098de9eec6ac1e5bc58f8bbc86a&from=zbdq6",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "甘肃卫视": [
+  "http://204.12.230.74:88/applive/gsws.m3u8?u=104.28.215.70&t=1796388909&k=f528c17c35c5a66ec8f66f79d1b6335e&a=cdnwh90",
+  "http://69.197.135.170:82/live/gsws.m3u8?jsbt=1796388892&jsbk=3d12b43487cba58b4201f6fea15ed997&from=zbdq7"
+ ],
+ "青海卫视": [
+  "http://192.187.126.162:82/live/qhws.m3u8?jsbt=1796388902&jsbk=c8cf578c41fcbcb1892049e24a447fbc&from=zbdq7",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "宁夏卫视": [
+  "http://173.208.234.146:82/live/nxws.m3u8?jsbt=1796388803&jsbk=3f198c4fcb4b594ec01140bb850a5236&from=zbdq6",
+  "http://204.12.242.162:82/live/nxws.m3u8?jsbt=1796388902&jsbk=ef172bb659d26ccf37c9d2845a6f1d2a&from=zbdq7"
+ ],
+ "新疆卫视": [
+  "http://173.208.190.226:88/applive/xjws.m3u8?u=104.28.215.70&t=1796388805&k=47f3333776c3fd9ed002bef178ee7002&a=zbdq6",
+  "http://204.12.242.162:82/live/xjws.m3u8?jsbt=1796388902&jsbk=02a181bd52ed122de85f8475d5aba3a7&from=zbdq7"
+ ],
+ "西藏卫视": [
+  "http://107.150.60.122:88/applive/xzws.m3u8?u=104.28.215.70&t=1796388805&k=78aae924ed6031da947ff3c0d2f4dd99&a=zbdq6",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "内蒙古卫视": [
+  "http://107.150.35.234:88/applive/mkt.m3u8?u=120.87.243.59&t=1796389279&k=359bcc99c9e9e86b272dafe509b5e9f9&a=cdnwh90",
+  "http://173.208.188.114:82/live/nmgws.m3u8?jsbt=1796388803&jsbk=fa684aa855dd13f4516d7f6e8727c460&from=zbdq6"
+ ],
+ "吉林卫视": [
+  "https://www.catvod.com/backup.m3u8",
+  "http://69.197.135.170:82/live/jlws.m3u8?jsbt=1796389024&jsbk=dea92a621f97b0d2cfe0eb4e21ebfeb8&from=zbdq5"
+ ],
+ "海南卫视": [
+  "https://www.catvod.com/backup.m3u8",
+  "http://204.12.221.218:82/live/lyws.m3u8?jsbt=1796389278&jsbk=ed8a19d1031ce826a36eeca64fbf04ae&from=cdnwh90"
+ ],
+ "重庆卫视": [
+  "http://74.91.31.18:82/live/cqws.m3u8?jsbt=1796388890&jsbk=52a4697d510e6fb390bb4d13e18c3c95&from=zbdq7",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "厦门卫视": [
+  "http://69.30.251.138:88/applive/xmws.m3u8?u=104.28.215.70&t=1796388902&k=8e1c841e2ae8bf37b391e8e1226d4dd0&a=zbdq7",
+  "http://173.208.190.226:88/applive/xmws.m3u8?u=104.28.215.70&t=1796388805&k=b3d02f16818cfc27ea5b085b28230aaf&a=zbdq6"
+ ],
+ "延边卫视": [
+  "https://srs.iyb983.cn/video/CYS/index.m3u8",
+  "http://gmxw.7766.org:808/hls/15/index.m3u8"
+ ],
+ "CETV1": [
+  "http://69.197.146.146:82/live/cetv1.m3u8?jsbt=1796389020&jsbk=52660545a6b9f196f2e4a3769497e21a&from=zbdq5",
+  "https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8"
+ ],
+ "CETV2": [
+  "http://183.11.239.36:808/hls/78/index.m3u8",
+  "http://61.138.99.166:10080/hls/18/index.m3u8"
+ ],
+ "CETV3": [
+  "http://198.204.230.114:82/live/cetv3.m3u8?jsbt=1796388890&jsbk=f3efb53b808982bd522b10d6c524205f&from=zbdq7"
+ ],
+ "CETV4": [
+  "http://183.11.239.36:808/hls/79/index.m3u8"
+ ],
+ "世界地理": [
+  "http://173.208.212.130:82/live/sjdl.m3u8?jsbt=1796388911&jsbk=89e22b4f6b2aeb06c56069ecbdb67338&from=cdnwh90",
+  "http://107.150.35.234:88/applive/sjdl.m3u8?u=104.28.215.70&t=1796388881&k=961613494b720886a01e342940321593&a=cdnwh89"
+ ],
+ "兵器科技": [
+  "http://63.141.224.162:82/live/gfjs.m3u8?jsbt=1796388881&jsbk=d2fee8d3585354a501919ad8e2954b75&from=cdnwh89",
+  "http://69.197.181.106:88/applive/gfjs.m3u8?u=104.28.215.70&t=1796389022&k=ca913b5eb10493d79655a4ead3cc6218&a=zbdq5"
+ ],
+ "卫生健康": [
+  "http://107.150.35.234:88/applive/wsjk.m3u8?u=104.28.215.70&t=1796388902&k=215e664a79b4d9d324cb41386cdd4e00&a=zbdq7",
+  "http://107.150.35.234:82/live/wsjk.m3u8?jsbt=1796388977&jsbk=1f60a7201b1be717e2cde12fb8c21e38"
+ ],
+ "发现之旅": [
+  "http://173.208.188.114:82/live/fxzl.m3u8?jsbt=1796388890&jsbk=05e72988fbf6e989eff6fff3273ee5dd&from=zbdq7",
+  "http://107.150.52.50:82/live/fxzl.m3u8?jsbt=1796388800&jsbk=5d652eceacf7da3a6755f14075b0e66c&from=zbdq6"
+ ],
+ "央视台球": [
+  "http://142.54.178.42:88/applive/ystq.m3u8?u=104.28.215.70&t=1796388805&k=762962ec2da8b3a894711d39b1f752d0&a=zbdq6",
+  "http://199.168.97.90:88/applive/ystq.m3u8?u=104.28.215.70&t=1796389029&k=fd9971c71e9a6ba4a19dbf8e52bd311a&a=zbdq5"
+ ],
+ "央视文化精品": [
+  "http://107.150.35.234:88/applive/ysjp.m3u8?u=104.28.215.70&t=1796388881&k=d509d0c065dcdc681df384de0c01b622&a=cdnwh89",
+  "http://107.150.35.234:82/live/ysjp.m3u8?jsbt=1796388977&jsbk=f06384d8e540ec18722daa2615734030"
+ ],
+ "女性时尚": [
+  "http://69.30.254.58:82/live/nxss.m3u8?jsbt=1796388803&jsbk=2ec6514f8423ce1c95740a3385dbf5fa&from=zbdq6",
+  "http://198.204.229.234:82/live/nxss.m3u8?jsbt=1796388906&jsbk=7b591b815a532af555111cf01978cab3&from=zbdq4"
+ ],
+ "怀旧剧场": [
+  "http://74.91.16.250:82/live/hjjc.m3u8?jsbt=1796388894&jsbk=dad23616c019275463c6834967c6ad1c&from=zbdq7",
+  "http://69.30.242.162:82/live/hjjc.m3u8?jsbt=1796388802&jsbk=9b28dc225b2990e12f48a531749c5095&from=zbdq6"
+ ],
+ "电视指南": [
+  "http://204.12.207.154:88/applive/dszn.m3u8?u=104.28.215.70&t=1796388869&k=b0af48aeadc606c68a6999bdeb92b12c&a=cdnwh89",
+  "http://69.30.254.58:82/live/dszn.m3u8?jsbt=1796388800&jsbk=8645fc3fa82c5d849bd5848a31bafed0&from=zbdq6"
+ ],
+ "第一剧场": [
+  "http://107.150.55.138:88/applive/dyjc.m3u8?u=104.28.215.70&t=1796388869&k=262e95a7d4fbd62a3d234d4861b4ea56&a=cdnwh89",
+  "http://107.150.55.138:82/live/dyjc.m3u8?jsbt=1796388971&jsbk=49161a2b99134d96b6a9ec939cce4d02"
+ ],
+ "老故事": [
+  "http://173.208.188.114:82/live/lgs.m3u8?jsbt=1796388911&jsbk=909304c750bd2ba6ec7d203b830b7ce8&from=cdnwh90",
+  "http://183.11.239.36:808/hls/26/index.m3u8"
+ ],
+ "风云剧场": [
+  "http://107.150.55.138:88/applive/fyjc.m3u8?u=104.28.215.70&t=1796388890&k=03bbb540a0b184577bd050db5c3cb01a&a=zbdq7",
+  "http://69.197.146.178:88/applive/102.m3u8?u=120.87.243.59&t=1796388871&k=b3292dace7a8aa4ae43d02be27c6584d&a=cdnwh89"
+ ],
+ "风云足球": [
+  "http://142.54.178.42:88/applive/fyzq.m3u8?u=104.28.215.70&t=1796388800&k=8929cdda1f36b861c1b3ad50f10d6d1e&a=zbdq6",
+  "http://198.204.229.234:82/live/fyzq.m3u8?jsbt=1796388909&jsbk=c97114fa92d2bfa9534d66c737d86ec8&from=cdnwh90"
+ ],
+ "风云音乐": [
+  "http://142.54.178.42:88/applive/fyyy.m3u8?u=104.28.247.69&t=1796388800&k=7adb88a7301e7edd83c698aa95b4db9f&a=zbdq6",
+  "http://198.204.229.234:82/live/fyyy.m3u8?jsbt=1796388881&jsbk=a327e93770208525dde58bda56ebae66&from=cdnwh89"
+ ],
+ "高尔夫网球": [
+  "http://142.54.178.42:88/applive/gefwq.m3u8?u=104.28.215.70&t=1796388801&k=1f097c274334d54b0b1b9b7d2346e1fa&a=zbdq6",
+  "http://204.12.207.154:88/applive/gefwq.m3u8?u=104.28.215.70&t=1796388892&k=c8c977b30ab13e4127f0b998b3fd8b84&a=zbdq7"
+ ],
+ "三沙卫视": [
+  "http://204.12.242.162:82/live/ssws.m3u8?jsbt=1796388902&jsbk=3325d2c86df3e2f9de0e607dd90e35a9&from=zbdq7",
+  "http://69.30.196.146:82/live/ssws.m3u8?jsbt=1796388804&jsbk=275dec98a44733d2f6a0c4460f6d060a&from=zbdq6"
+ ],
+ "兵团卫视": [
+  "http://173.208.190.226:88/applive/btws.m3u8?u=104.28.215.70&t=1796388797&k=fdb08eebe4da2e4d73cd37f92f84f14c&a=zbdq6",
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "农林卫视": [
+  "http://69.30.245.226:88/applive/snnl.m3u8?u=104.28.215.70&t=1796389278&k=5cbb55ab43ef7093f525c0cb4bc64680&a=cdnwh90",
+  "http://222.90.21.30:9901/hls/66/index.m3u8"
+ ],
+ "南方卫视": [
+  "http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1",
+  "http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1"
+ ],
+ "大湾区卫视": [
+  "http://142.54.179.26:88/applive/nfws.m3u8?u=104.28.215.70&t=1796388896&k=0eb3c2fefa3c3c05016da54a2a4907c5&a=zbdq7",
+  "http://107.150.42.114:82/live/nfws.m3u8?jsbt=1796388803&jsbk=cec050cf02bda6f075b333bee4b87abb&from=zbdq6"
+ ],
+ "安多卫视": [
+  "http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "康巴卫视": [
+  "http://110.185.237.164:8888/hls/30/index.m3u8"
+ ],
+ "海峡卫视": [
+  "https://live1-fuyun.fjtv.net/haixiapd/hd/live.m3u8?_upt=eb506e731796398764",
+  "http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8"
+ ],
+ "香港卫视": [
+  "https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8",
+  "https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2/index.m3u8?playHost=piccpndks.v.kcdnvip.com"
+ ],
+ "BBS佛教广播": [
+  "http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1403706733.m3u8"
+ ],
+ "CNA": [
+  "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd",
+  "https://live1.mediadesk.al/cnatvlive.m3u8"
+ ],
+ "CNN": [
+  "http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/6499/index.m3u8"
+ ],
+ "Discovery": [
+  "http://ott.watch/stream/E9LDH2ZCN7/146.m3u8"
+ ],
+ "TVBPearl": [
+  "http://183.62.8.58:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "http://183.239.108.37:1698/hls/93/index.m3u8"
+ ],
+ "TVBPlus": [
+  "https://cdn3.indevs.in/stream/tvb/tvbp/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=",
+  "http://50.7.233.114:8278/j2_twn/playlist.m3u8"
+ ],
+ "TVBS": [
+  "http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837",
+  "http://50.7.233.114:8278/tvbs/playlist.m3u8"
+ ],
+ "TVBS亚洲": [
+  "http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8",
+  "http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8"
+ ],
+ "TVBS新闻台": [
+  "http://4gtv.cnlive.club/channel/n1ea96b20/index.m3u8?q=1782639885837",
+  "http://61.221.215.25:8800/hls/9/index.m3u8"
+ ],
+ "TVB星河": [
+  "http://cc.123.rr.kg/163189/tvbxh"
+ ],
+ "TVB翡翠台": [
+  "https://cdn3.indevs.in/stream/live/hlt/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid="
+ ],
+ "ViuTV": [
+  "http://dk2812.weitachou.cn/live/xvb5ak1h8sqv1aqzfkq94b4qfxc7z2eu.m3u8"
+ ],
+ "YMG未来": [
+  "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8"
+ ],
+ "七台河新闻综合": [
+  "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8"
+ ],
+ "万荣综合": [
+  "http://60.222.246.220:19433/hls1.m3u8"
+ ],
+ "三明新闻综合": [
+  "https://ls.qingting.fm/live/5022100/64k.m3u8"
+ ],
+ "三立戏剧": [
+  "http://61.221.215.25:8800/hls/41/index.m3u8"
+ ],
+ "三立新闻台": [
+  "https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8"
+ ],
+ "三立综合台": [
+  "http://4gtv.cnlive.club/channel/45c7d3e3/index.m3u8?q=1782639885837"
+ ],
+ "上海点掌财经": [
+  "https://volcanopull.aniu.tv/live/aniu2/index.m3u8"
+ ],
+ "上海都市": [
+  "http://192.187.115.106:82/live/shyl.m3u8?jsbt=1796388976&jsbk=f6b3a046e13c9226f348398e522eb577"
+ ],
+ "上虞文化": [
+  "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed"
+ ],
+ "上虞文化影院": [
+  "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8"
+ ],
+ "上虞新商都": [
+  "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8"
+ ],
+ "上虞新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed"
+ ],
+ "上饶新闻综合": [
+  "https://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2074041197-de7f47f4c71546efbd32c81488e7b369-0-e12da583e94c06189c5d3123f72d8270"
+ ],
+ "上饶经济旅游": [
+  "https://hls.quklive.com/live/play-sh-21.quklive.com/1758679936307088.m3u8?auth_key=2074041375-f7420661d0514d3ca7f389cb109e9562-0-beb32b269e29632e1e8d831f168de50a"
+ ],
+ "东丰综合": [
+  "http://stream5.jlntv.cn/df/sd/live.m3u8"
+ ],
+ "东方影视": [
+  "http://199.168.97.90:82/live/shdsj.m3u8?jsbt=1796388975&jsbk=a694aa8262406c2cde65052f3bf0af09",
+  "http://199.168.97.90:88/applive/shdsj.m3u8?u=104.28.215.70&t=1796389026&k=edafa21dc4cb50e4b812e9fa9c30f545&a=zbdq5"
+ ],
+ "东森幼幼台": [
+  "http://50.7.233.114:8278/yoyo_twn/playlist.m3u8"
+ ],
+ "东森戏剧台": [
+  "http://50.7.233.114:8278/ettvdrama/playlist.m3u8"
+ ],
+ "东森新闻台": [
+  "http://4gtv.cnlive.club/channel/n5ca63a3a/index.m3u8?q=1782639885837",
+  "http://50.7.233.114:8278/ettvnews/playlist.m3u8"
+ ],
+ "东森洋片台": [
+  "https://www.catvod.com/backup.m3u8",
+  "http://50.7.233.114:8278/ettvwestern/playlist.m3u8"
+ ],
+ "东森电影台": [
+  "http://50.7.233.114:8278/ettvmovie/playlist.m3u8"
+ ],
+ "东森综合台": [
+  "http://50.7.233.114:8278/ettvzhonghe/playlist.m3u8"
+ ],
+ "东森美洲卫视": [
+  "http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8",
+  "http://38.64.72.148/hls/modn/list/2015/chunklist0.m3u8"
+ ],
+ "东森财经新闻台": [
+  "http://4gtv.cnlive.club/channel/57ce2e74/index.m3u8?q=1782639885837"
+ ],
+ "东森超视": [
+  "http://38.64.72.148:80/hls/modn/list/2013/chunklist0.m3u8"
+ ],
+ "东阳影视生活": [
+  "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8"
+ ],
+ "中国蓝新闻": [
+  "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8"
+ ],
+ "中天亚洲台": [
+  "http://50.7.233.114:8278/ctiasia_twn/playlist.m3u8",
+  "http://dk2812.weitachou.cn/live/xvb5ak1h8sqv1aqzfkq94b4qfxc7z2eu.m3u8"
+ ],
+ "中天娱乐台": [
+  "http://61.221.215.25:8800/hls/47/index.m3u8",
+  "http://dk2812.weitachou.cn/live/xvb5ak1h8sqv1aqzfkq94b4qfxc7z2eu.m3u8"
+ ],
+ "中天新闻台": [
+  "http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837",
+  "http://111.0.115.129:8081/live/000ztxw.m3u8"
+ ],
+ "中天综合台": [
+  "http://dk2812.weitachou.cn/live/xvb5ak1h8sqv1aqzfkq94b4qfxc7z2eu.m3u8",
+  "http://50.7.233.114:8278/ctizhonghe/playlist.m3u8"
+ ],
+ "中视": [
+  "http://4gtv.cnlive.club/channel/n722644d8/index.m3u8?q=1782639885837",
+  "http://37.27.111.214:8080/live/7/hls.m3u8"
+ ],
+ "中视新闻": [
+  "http://4gtv.cnlive.club/channel/7e6461d6/index.m3u8?q=1782639885837",
+  "http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8"
+ ],
+ "之江纪录": [
+  "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+  "http://112.26.214.2:4000/zj_zhijiangjilu/playlist.m3u8"
+ ],
+ "乐至综合": [
+  "http://175.155.106.72:89/live1/live1.m3u8?zsicd"
+ ],
+ "九台综合": [
+  "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8"
+ ],
+ "云和新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8"
+ ],
+ "云和新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8"
+ ],
+ "云霄综合": [
+  "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian",
+  "https://live.zzyxxw.com:2443/live/xwzh.m3u8"
+ ],
+ "井研综合": [
+  "https://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8"
+ ],
+ "人与自然": [
+  "http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1425e1d505654cb48ba82b807b221193/1200.m3u8"
+ ],
+ "仁怀新闻": [
+  "http://aliyun-live.rh163.cn/live/app1.m3u8?auth_key=1796389936-0-0-127799a22a5c26d621e49491d4141983"
+ ],
+ "优漫卡通": [
+  "http://69.197.146.146:82/live/ymkt.m3u8?jsbt=1796388805&jsbk=7b4cd5326788828a691bd661cec4f67b&from=zbdq6"
+ ],
+ "余姚姚江文化": [
+  "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed"
+ ],
+ "余姚综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8"
+ ],
+ "余杭新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed?"
+ ],
+ "余杭未来": [
+  "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8"
+ ],
+ "余杭未来E": [
+  "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8"
+ ],
+ "余杭综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8"
+ ],
+ "佛山综合": [
+  "http://120.87.4.28:80/PLTV/88888973/224/3221226668/10000100000000060000000002162264_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xhmE6pZfEV4YPwVKb17C5HQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601&icpid=88888973&from=4&hms_devid=1666&prioritypopid=4&online=1796388844"
+ ],
+ "信丰综合频道": [
+  "https://play-a2.quklive.com/live/1761874123034214.m3u8"
+ ],
+ "全纪实": [
+  "http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=0&authid=0"
+ ],
+ "八大娱乐台": [
+  "https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8"
+ ],
+ "公视": [
+  "https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8"
+ ],
+ "兰溪新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?"
+ ],
+ "兰溪新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8"
+ ],
+ "兵团七师胡杨河新闻综合": [
+  "https://liveout.btzx.com.cn/ybtkau/078syl.m3u8"
+ ],
+ "内蒙农牧": [
+  "http://61.138.99.166:10080/hls/35/index.m3u8",
+  "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
+ ],
+ "内蒙文体": [
+  "http://61.138.99.166:10080/hls/33/index.m3u8",
+  "http://play1-qk.nmtv.cn/live/1769652136365000.m3u8"
+ ],
+ "内蒙经济": [
+  "http://61.138.99.166:10080/hls/34/index.m3u8",
+  "http://play1-qk.nmtv.cn/live/1769652200508020.m3u8"
+ ],
+ "凌云综合": [
+  "https://lives.myun.tv/live/lnp683z5.m3u8"
+ ],
+ "凤凰中文": [
+  "http://cc.123.rr.kg/163189/fhzw",
+  "http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8"
+ ],
+ "凤凰电影": [
+  "http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "凤凰资讯": [
+  "http://cc.123.rr.kg/163189/fhzx",
+  "http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8"
+ ],
+ "凤凰香港": [
+  "http://183.239.108.37:1698/hls/97/index.m3u8",
+  "http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8"
+ ],
+ "动作电影": [
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "动漫秀场": [
+  "http://183.237.95.108:9901/tsfile/live/1104_1.m3u8?key=txiptv&playlive=0&authid=0"
+ ],
+ "动物世界": [
+  "http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/71d7dce230b74c1b9e35b41e837ffc5f/1200.m3u8"
+ ],
+ "动物星球": [
+  "http://61.221.215.25:8800/hls/57/index.m3u8",
+  "http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8"
+ ],
+ "北京体育休闲": [
+  "http://173.208.150.154:82/live/btv6.m3u8?jsbt=1796389014&jsbk=be13c499341b3bdd8b3134d18550f843&from=zbdq5"
+ ],
+ "北京新闻": [
+  "http://173.208.150.154:82/live/btv9.m3u8?jsbt=1796389014&jsbk=af32f945fa1b7ed198f9ddd918c196df&from=zbdq5",
+  "https://brtv-radiolive.rbc.cn/alive/fm945.m3u8"
+ ],
+ "北京生活": [
+  "http://173.208.150.154:82/live/btv7.m3u8?jsbt=1796389013&jsbk=74a676a2b1a775d86cc8f433de509ec0&from=zbdq5"
+ ],
+ "北京财经": [
+  "http://173.208.150.154:82/live/btv5.m3u8?jsbt=1796389014&jsbk=a7bfc4727b32874704020c90c454d3be&from=zbdq5"
+ ],
+ "北京青年": [
+  "http://a1live.livecdn.yicai.com/live/radio_tv.m3u8"
+ ],
+ "半岛新闻": [
+  "http://live-hls-web-aja.getaj.net/AJA/02.m3u8"
+ ],
+ "华视": [
+  "http://4gtv.cnlive.club/channel/n721fc25a/index.m3u8?q=1782639885837",
+  "http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8"
+ ],
+ "华视新闻": [
+  "http://4gtv.cnlive.club/channel/n692bc32c/index.m3u8?q=1782639885837",
+  "https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8"
+ ],
+ "南京十八": [
+  "https://nklive.nbs.cn/hls/1173a815-bfdb-4c3c-9f73-89ec37ae7716/index.m3u8"
+ ],
+ "南京教科": [
+  "https://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8"
+ ],
+ "南京新闻综合": [
+  "https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8"
+ ],
+ "南国都市": [
+  "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
+  "https://tencentplaywebsite.gztv.com/live/nanguodushi.m3u8?txSecret=dfbc6012d006ae71a8254ef6d40fa592&txTime=1a24121ed35"
+ ],
+ "南康综合频道": [
+  "https://play-a2.quklive.com/live/1758525653004384.m3u8"
+ ],
+ "卡酷少儿": [
+  "http://107.150.39.250:82/live/btvkk.m3u8?jsbt=1796388797&jsbk=a003ed1726f17b3ebde8b7f29e0d099f&from=zbdq6",
+  "http://218.13.170.98:9901/tsfile/live/1021_1.m3u8"
+ ],
+ "双流综合": [
+  "https://p2hs.vzan.com/slowlive/371673471833525863/live.m3u8"
+ ],
+ "双辽综合": [
+  "http://stream5.jlntv.cn/sl/sd/live.m3u8"
+ ],
+ "台视": [
+  "http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8",
+  "http://173.208.212.130:82/live/yss.m3u8?jsbt=1796389040&jsbk=e6379727a5a231291f7d8ff0e2ee2466&app=zjstream2"
+ ],
+ "吉林生活": [
+  "http://107.150.60.122:88/applive/jlsh.m3u8?u=104.28.215.70&t=1796388803&k=0efa945e903b204fb4c72e828ede121e&a=zbdq6",
+  "http://198.204.240.250:82/live/jlsh.m3u8?jsbt=1796388895&jsbk=85607d356ce6e4850e008223c494e9e7&from=zbdq7"
+ ],
+ "吉林都市": [
+  "http://107.150.60.122:88/applive/jlds.m3u8?u=104.28.215.70&t=1796388803&k=84f3e149062958b86368a2c7a7a8a693&a=zbdq6",
+  "http://198.204.240.250:82/live/jlds.m3u8?jsbt=1796388906&jsbk=a21c460fdadf28f1313511fc533df7e5&from=zbdq4"
+ ],
+ "哈哈炫动": [
+  "http://192.187.98.98:82/live/xdkt.m3u8?jsbt=1796388977&jsbk=7f7a8c81270755715d9e64a91d682c1d",
+  "http://198.204.240.250:82/live/xdkt.m3u8?jsbt=1796389027&jsbk=531f385184f7a8da5cedf379f9fd6b70&from=zbdq5"
+ ],
+ "哈尔滨娱乐": [
+  "http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild"
+ ],
+ "哈尔滨影视": [
+  "http://stream.hrbtv.net/yspd/sd/live.m3u8"
+ ],
+ "哈尔滨新闻综合": [
+  "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild"
+ ],
+ "哈尔滨生活": [
+  "http://stream.hrbtv.net/shpd/sd/live.m3u8"
+ ],
+ "哈尔滨资讯": [
+  "http://stream.hrbtv.net/zxpd/sd/live.m3u8"
+ ],
+ "嘉佳卡通": [
+  "http://69.197.146.146:82/live/gdjjkt.m3u8?jsbt=1796388800&jsbk=d79823b13000ba1bbeefc30b6e42c108&from=zbdq6",
+  "http://107.150.35.234:88/applive/mkt.m3u8?u=120.87.243.59&t=1796389276&k=e28b3d8347284c8a297460c4bf13cb3a&a=cdnwh90"
+ ],
+ "嘉兴新闻综合": [
+  "https://ali-xwl.cztv.com/live/jiaxingds.m3u8",
+  "https://l.cztvcloud.com/channels/lantian/sxchannel06/1080p.m3u8"
+ ],
+ "嘉定电视台": [
+  "http://5730.liveplay.myqcloud.com/live/jcmcTV.m3u8"
+ ],
+ "固镇新闻": [
+  "http://www.guzhenm.com:7001/hls/hd-live.m3u8"
+ ],
+ "大竹新闻综合": [
+  "https://lmt.dazhutv.cn/live1/live1.m3u8"
+ ],
+ "天津文艺": [
+  "http://204.12.241.18:82/live/tjtv2.m3u8?jsbt=1796389027&jsbk=7a285068bdd9c8445ff60e33771f29b4&from=zbdq5"
+ ],
+ "天津新闻": [
+  "http://204.12.241.18:82/live/tjtv1.m3u8?jsbt=1796388977&jsbk=ebe07185d369c31c0a3948a3e4446369"
+ ],
+ "天津都市": [
+  "http://204.12.241.18:82/live/tjtv4.m3u8?jsbt=1796388977&jsbk=959390e9b3fb57a2e33d46704cf64435"
+ ],
+ "太谷新闻综合": [
+  "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0"
+ ],
+ "夹江新闻综合": [
+  "http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd"
+ ],
+ "奎屯哈萨克语": [
+  "http://218.84.12.186:8002/hls/main/playlist.m3u8"
+ ],
+ "姚江文化": [
+  "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8"
+ ],
+ "安徽导视": [
+  "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8"
+ ],
+ "安顺新闻": [
+  "https://ls.qingting.fm/live/5022203/64k.m3u8"
+ ],
+ "山东少儿": [
+  "http://144.123.165.186:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "山西影视": [
+  "http://113.26.251.182:8009/hls/21/index.m3u8"
+ ],
+ "山西文体生活": [
+  "http://113.26.251.182:8009/hls/23/index.m3u8"
+ ],
+ "山西社会与法治": [
+  "http://113.26.251.182:8009/hls/22/index.m3u8"
+ ],
+ "峨边电视台": [
+  "http://applive.iebrmt.cn/live/ls1.m3u8?txSecret=c9d94de7720d19569051c533a7ec43a9&txTime=8375D652"
+ ],
+ "崇明电视台": [
+  "https://p2txnj.njyqkj0ksyz.cc/slowlive/618839028840202594/live.m3u8?zbid=279676481&tpid=158969617"
+ ],
+ "嵊州新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?"
+ ],
+ "嵊泗综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8"
+ ],
+ "平湖新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?"
+ ],
+ "平湖新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed"
+ ],
+ "平湖民生": [
+  "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?"
+ ],
+ "平湖民生休闲": [
+  "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8"
+ ],
+ "平遥新闻综合": [
+  "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8"
+ ],
+ "广东新闻": [
+  "http://142.54.179.26:88/applive/gdxw.m3u8?u=104.28.215.70&t=1796388884&k=ac9cda8b211620d48fb41df2bfd6adbd&a=cdnwh93",
+  "http://107.150.35.234:88/applive/mkt.m3u8?u=120.87.243.59&t=1796388892&k=dc547ec771a598d75aef323120984f99&a=tvzb0007"
+ ],
+ "广东民生": [
+  "http://173.208.214.74:82/live/gdgg.m3u8?jsbt=1796388891&jsbk=38d7c0e2aa82d135127637b325f6e0fe&from=zbdq7",
+  "http://183.62.8.58:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "广东珠江": [
+  "http://69.197.146.178:88/applive/105.m3u8?u=120.87.243.59&t=1796388801&k=8f83b46ee363be1648279d9ef4d5b110&a=tvzb0006",
+  "http://142.54.179.26:88/applive/gdzj.m3u8?u=104.28.215.70&t=1796388884&k=edc5e20d1212f4151b77b0148fb2d1ed&a=cdnwh93"
+ ],
+ "广安公共": [
+  "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd"
+ ],
+ "广州影视": [
+  "http://xhyx.gz.cn:1698/hls/93/index.m3u8"
+ ],
+ "广州新闻": [
+  "http://cdn16.123.rr.kg/163189/gzxw",
+  "https://168.sryze.cc/163189/gzxw"
+ ],
+ "广州综合": [
+  "https://168.sryze.cc/163189/gzzh",
+  "https://cdn16.123.rr.kg/163189/gzzh"
+ ],
+ "广德生活": [
+  "https://live.gdtv.ah.cn/live/newsTV.m3u8"
+ ],
+ "广西新闻": [
+  "http://107.150.32.90:82/live/gxxw.m3u8?jsbt=1796388893&jsbk=a29cf6be221bbac08e259709a6eac1e3&from=zbdq7",
+  "http://110.72.84.44:808/hls/206/index.m3u8"
+ ],
+ "庆元综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed"
+ ],
+ "延边朝鲜语综合": [
+  "https://srs.iyb983.cn/video/ybtv1/index.m3u8"
+ ],
+ "延边汉语综合": [
+  "https://srs.iyb983.cn/video/ybtv2/index.m3u8"
+ ],
+ "开化公园": [
+  "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?"
+ ],
+ "开化国家公园": [
+  "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed"
+ ],
+ "开化新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?"
+ ],
+ "开化新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed"
+ ],
+ "开江新闻综合": [
+  "https://lmt.kjzx.net:98/live1/live1.m3u8"
+ ],
+ "徐州公共频道": [
+  "http://stream3.huaihai.tv/xz4t/sd/live.m3u8"
+ ],
+ "徐州新闻综合": [
+  "http://stream3.huaihai.tv/xwzh1t/sd/live.m3u8"
+ ],
+ "徐州经济生活": [
+  "http://stream3.huaihai.tv/xz2t/sd/live.m3u8"
+ ],
+ "德化新闻综合": [
+  "https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8"
+ ],
+ "德惠综合": [
+  "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8"
+ ],
+ "成都高新电视": [
+  "https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b"
+ ],
+ "文成综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed"
+ ],
+ "新余新闻综合": [
+  "http://175.178.86.156:8001/hls/w_MGyzT4AuoD4I3TRAoQxjGRQwg74r0M/playlist.m3u8"
+ ],
+ "新加坡": [
+  "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8"
+ ],
+ "新加坡国际": [
+  "http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
+ ],
+ "新昌新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8"
+ ],
+ "新昌生活": [
+  "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8"
+ ],
+ "新沂新闻频道": [
+  "http://live.xysrmt.cn/xwzh/sd/live.m3u8"
+ ],
+ "新沂生活频道": [
+  "http://live.xysrmt.cn/shpd/sd/live.m3u8"
+ ],
+ "新疆奎屯汉语综合": [
+  "http://218.84.12.186:8001/hls/main/playlist.m3u8"
+ ],
+ "新闻综合": [
+  "http://p2.vzan.com/slowlive/596867413819827251/live.m3u8",
+  "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
+ ],
+ "无线新闻": [
+  "https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8",
+  "https://cc.123.rr.kg/163189/wxxw"
+ ],
+ "旺苍新闻综合": [
+  "http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8",
+  "http://channel.wcrmt.cn/nmip-media/channellive/channel105268/playlist.m3u8"
+ ],
+ "春晚2024": [
+  "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8"
+ ],
+ "晋江电视台": [
+  "https://live.ijjnews.com/jjtv/sd/live.m3u8"
+ ],
+ "普陀新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8"
+ ],
+ "普陀新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed"
+ ],
+ "普陀电视台": [
+  "https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8"
+ ],
+ "朝鲜中央台": [
+  "http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8"
+ ],
+ "杭州综合": [
+  "https://ali-xwl.cztv.com/live/hangzhouds.m3u8",
+  "https://play.htv-1.com/tv/htv1.m3u8"
+ ],
+ "松潘新闻综合": [
+  "http://live.spccmc.com:90/live/spxwzh.m3u8"
+ ],
+ "松阳综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8"
+ ],
+ "柳河综合": [
+  "http://stream5.jlntv.cn/lh/sd/live.m3u8"
+ ],
+ "桦甸综合": [
+  "http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild"
+ ],
+ "梅河口综合": [
+  "http://stream4.jlntv.cn/mhk/sd/live.m3u8"
+ ],
+ "梨园": [
+  "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549",
+  "http://222.89.19.132:808/hls/24/index.m3u8"
+ ],
+ "欢笑剧场": [
+  "http://192.151.159.122:82/live/hxjc.m3u8?jsbt=1796388974&jsbk=01b8567d657e6fa38710a30948008ef0"
+ ],
+ "歙县综合": [
+  "https://ahlive.ahwanyun.cn/live/09c5ad9fdb8a44fbaf152b03f8402589/hls.m3u8"
+ ],
+ "武义新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed\\r\\n",
+  "http://play-sh13.quklive.com/live/1707437639053211.m3u8?auth_key=2039926222-0c20643324d74ab6bca329f2864d9615-0-ad7dc9def9f83b2cc7693a23f6d91251"
+ ],
+ "武汉一台新闻综合": [
+  "https://ls.qingting.fm/live/20198/64k.m3u8",
+  "https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80"
+ ],
+ "武进新闻频道": [
+  "https://live.wjyanghu.com/live/CH1.m3u8?zjiangsd"
+ ],
+ "武进生活频道": [
+  "https://live.wjyanghu.com/live/CH2.m3u8"
+ ],
+ "民视": [
+  "http://4gtv.cnlive.club/channel/n7222a63c/index.m3u8?q=1782639885837",
+  "http://37.27.111.214:8080/live/6/hls.m3u8"
+ ],
+ "民视台湾台": [
+  "http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837",
+  "http://50.7.233.114:8278/ftvtaiwan_twn/playlist.m3u8"
+ ],
+ "民视新闻台": [
+  "http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8",
+  "http://38.64.72.148/hls/modn/list/4012/chunklist1.m3u8"
+ ],
+ "民视第一台": [
+  "http://4gtv.cnlive.club/channel/nc56ba28/index.m3u8?q=1782639885837"
+ ],
+ "民视综艺台": [
+  "http://4gtv.cnlive.club/channel/nc46cff5/index.m3u8?q=1782639885837"
+ ],
+ "永嘉新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed"
+ ],
+ "求索动物": [
+  "http://69.197.181.106:88/applive/qsdw.m3u8?u=104.28.215.70&t=1796388902&k=cc4dcf9d6900aa84c067ff72692c83f6&a=cdnwh95"
+ ],
+ "汕头综合": [
+  "http://xhyx.gz.cn:1698/hls/59/index.m3u8"
+ ],
+ "汕尾文化生活": [
+  "http://xhyx.gz.cn:1698/hls/61/index.m3u8"
+ ],
+ "汕尾新闻综合": [
+  "https://iswtv.swrtv.com/live/xwzhpd.m3u8"
+ ],
+ "江夏新闻综合": [
+  "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd"
+ ],
+ "江津新闻综合": [
+  "http://222.179.155.21:1935/ch1.m3u8"
+ ],
+ "江西公共农业": [
+  "http://69.30.223.42:82/live/jxtv5.m3u8?jsbt=1796388895&jsbk=b6e7853bc8f562e125f5b55c23397675&from=zbdq7"
+ ],
+ "江西少儿家庭": [
+  "http://69.30.223.42:82/live/jxtv6.m3u8?jsbt=1796388895&jsbk=98b3e487bf58aa1bab0b11c067b8d61e&from=zbdq7",
+  "http://173.208.214.74:82/live/jxtv6.m3u8?jsbt=1796388803&jsbk=b00dcf6a33ab42f13ba3bcd88d1e7eff&from=zbdq6"
+ ],
+ "江西新闻": [
+  "http://69.30.223.42:82/live/jxtv7.m3u8?jsbt=1796388895&jsbk=967e8a5af1add940ddf13a88bbe26cd1&from=zbdq7",
+  "http://173.208.214.74:82/live/jxtv7.m3u8?jsbt=1796388803&jsbk=20becc822c182e2b62dae0f802969a66&from=zbdq6"
+ ],
+ "江西经济生活": [
+  "http://107.150.35.234:88/applive/mkt.m3u8?u=120.87.243.59&t=1796388895&k=466c0cfc73ef8a2e6237c1c6857ea36c&a=tvzb0007"
+ ],
+ "江西都市": [
+  "http://69.30.223.42:82/live/jxtv2.m3u8?jsbt=1796388895&jsbk=6c6c596e6bd08b0a9132360019816844&from=zbdq7"
+ ],
+ "汪清综合": [
+  "http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild"
+ ],
+ "汶川新闻综合": [
+  "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd",
+  "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01"
+ ],
+ "河北农民": [
+  "https://ls.qingting.fm/live/1650/64k.m3u8",
+  "https://radio.pull.hebtv.com/live/hebnczx.m3u8"
+ ],
+ "河北少儿科教": [
+  "http://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1893427200&k=d4a455b288ebbc0f53903f4750372b0f"
+ ],
+ "河北都市": [
+  "https://tv.pull.hebtv.com/jishi/dushipindao.m3u8?t=1854721069&k=50ffb8a4f5bdbdec2e065070270be4f7",
+  "http://112.26.214.2:4000/hb_hebeidushi/playlist.m3u8"
+ ],
+ "河南民生": [
+  "http://39.165.39.49:85/tsfile/live/1109_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "http://222.89.19.132:808/hls/18/index.m3u8"
+ ],
+ "河南都市": [
+  "http://39.165.39.49:85/tsfile/live/1106_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "http://zzssw01.55555.io:9901/tsfile/live/1002_1.m3u8"
+ ],
+ "泰国ASTVNews1": [
+  "http://news1.live14.com/stream/news1_hi.m3u8"
+ ],
+ "泸县新闻综合": [
+  "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd",
+  "http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8"
+ ],
+ "洞头综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?",
+  "https://hls.quklive.com/live/play-sh-21.quklive.com/1735612228127376.m3u8?auth_key=2076143235-cf7ae587445f46709dd7d598fb94b9d3-0-64f257e587fc4d964d6041ce4811ae14"
+ ],
+ "浙江公共新闻": [
+  "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+ ],
+ "浙江国际": [
+  "http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8"
+ ],
+ "浙江少儿": [
+  "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
+  "http://124.90.45.52:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "浙江影视": [
+  "https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8"
+ ],
+ "浙江教科": [
+  "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
+ ],
+ "浙江教科影视": [
+  "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8"
+ ],
+ "浙江教科影院": [
+  "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?zzhed"
+ ],
+ "浙江教育": [
+  "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8"
+ ],
+ "浙江数码时代": [
+  "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8"
+ ],
+ "浙江新闻": [
+  "http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
+  "http://124.90.45.52:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "浙江民生休闲": [
+  "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
+ ],
+ "浙江生活": [
+  "http://124.90.45.52:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8"
+ ],
+ "浙江遂昌": [
+  "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8"
+ ],
+ "浙江钱江": [
+  "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+  "http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8"
+ ],
+ "海南新闻": [
+  "http://hainan.lbds.us.ci/?id=3"
+ ],
+ "海南自贸": [
+  "http://hainan.lbds.us.ci/?id=1"
+ ],
+ "海宁新闻综合": [
+  "http://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8"
+ ],
+ "涡阳新闻综合": [
+  "http://220.180.124.18:888/live/ch2.m3u8"
+ ],
+ "涪陵电视台": [
+  "http://183.64.215.48:1002/1.m3u8"
+ ],
+ "深圳少儿": [
+  "http://183.11.239.36:808/hls/157/index.m3u8"
+ ],
+ "深圳电视剧频道": [
+  "http://183.11.239.36:808/hls/141/index.m3u8"
+ ],
+ "渠县新闻综合": [
+  "http://183.222.248.153:81/hls/cfp2p8m3.m3u8"
+ ],
+ "温州新闻综合": [
+  "https://ali-xwl.cztv.com/live/wenzhouds.m3u8",
+  "https://l.cztvcloud.com/channels/lantian/sxchannel03/1080p.m3u8"
+ ],
+ "湖北经济": [
+  "http://221.232.196.76:7777/tsfile/live/0132_3.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "湖北综合": [
+  "http://107.150.35.234:88/applive/mkt.m3u8?u=120.87.243.59&t=1796388895&k=466c0cfc73ef8a2e6237c1c6857ea36c&a=tvzb0007"
+ ],
+ "湖南国际": [
+  "http://63.141.239.226:88/applive/hngj.m3u8?u=104.28.215.70&t=1796388894&k=4715c01f05c33d0c5e8b2848deb338d2&a=zbdq7",
+  "http://175.8.214.163:9002/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "湖南娱乐": [
+  "http://173.208.179.74:82/live/hnyl.m3u8?jsbt=1796388895&jsbk=b9af8b27b6b2cc1d47a366ef355f9b44&from=zbdq7",
+  "http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv"
+ ],
+ "湖南教育": [
+  "http://173.208.179.74:82/live/hnjy.m3u8?jsbt=1796388802&jsbk=1839fc146e513bddbbc4d7b777a16d65&from=zbdq6",
+  "http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv"
+ ],
+ "湖南爱晚": [
+  "http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv",
+  "http://112.26.214.2:4000/mg_hnaw/playlist.m3u8"
+ ],
+ "湖南电影": [
+  "http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv",
+  "http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "湖南电视剧": [
+  "http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv",
+  "http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTIwLjg1LjExOC4yMTAmdGVybT0xJm1hY2lkPSZxaWQ9JnJhdXRoX2VuYWJsZT1vZmYmY2RuZXhfaWQ9cXFfcGhvbmVfbGl2ZSZlcz0xNzk2NDE3NTgxJnV1aWQ9NzljNjE4NzU0ZTU3NTU4MzU4OTk4NTc1NWViMzliMzgtNzg1NTc2ZDImcz01ZWFmNzMwODA4NTgyOTNmZTFjMWQyYzU2ODM1ZGNiYSZ1aWQ9Jm5kdj1wY19jbGllbnQtUEN3ZWJfMS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8"
+ ],
+ "湖南经视": [
+  "http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv",
+  "http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "湖南都市": [
+  "http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv",
+  "http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "湖南金鹰纪实": [
+  "http://221.226.51.220:50081/newlive/live/hls/39/live.m3u8"
+ ],
+ "湖州公共": [
+  "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e&amp;fbl="
+ ],
+ "湖州文化娱乐": [
+  "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&fbl="
+ ],
+ "湖州新闻综合": [
+  "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=",
+  "https://ali-xwl.cztv.com/live/huzhouds.m3u8"
+ ],
+ "灌阳新闻综合": [
+  "https://ls.qingting.fm/live/5043/64k.m3u8"
+ ],
+ "玉山新闻综合": [
+  "https://play-a2.quklive.com/live/1744269699236128.m3u8"
+ ],
+ "玛纳斯综合": [
+  "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd"
+ ],
+ "珲春新闻综合": [
+  "http://stream8.jlntv.cn/hctv/sd/live.m3u8"
+ ],
+ "瑞金综合频道": [
+  "https://play-a2.quklive.com/live/1760408109205119.m3u8"
+ ],
+ "甘南县综合": [
+  "https://stream.hrbtv.net/zxpd/sd/live.m3u8"
+ ],
+ "甘肃少儿": [
+  "https://live.gstv.com.cn/live/456r6be.m3u8"
+ ],
+ "生活时尚": [
+  "http://63.141.230.178:82/live/shss.m3u8?jsbt=1796388975&jsbk=822456acc2830a536e6f1d61f42bef79",
+  "http://63.141.230.178:88/applive/shss.m3u8?u=104.28.215.70&t=1796389025&k=648a02d41e1bb5ebca657d1f05cde6de&a=zbdq5"
+ ],
+ "磐石综合": [
+  "http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild"
+ ],
+ "福建少儿": [
+  "http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8",
+  "http://107.150.60.122:88/applive/fjse.m3u8?u=104.28.215.70&t=1796389021&k=8d7dd7c2a64a574be33448d342cb81eb&a=zbdq5"
+ ],
+ "福建新闻": [
+  "http://107.150.60.122:88/applive/fjxw.m3u8?u=104.28.215.70&t=1796389020&k=11eb7f9e14b69c206a36b271acf3874d&a=zbdq5",
+  "http://120.40.39.246:352/newlive/live/hls/18/live.m3u8"
+ ],
+ "福建海峡卫视": [
+  "https://live1-fuyun.fjtv.net/haixiapd/hd/live.m3u8?_upt=eb506e731796398764"
+ ],
+ "福建电视剧": [
+  "http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8",
+  "http://107.150.60.122:88/applive/fjds.m3u8?u=104.28.215.70&t=1796389020&k=92d1d0389abc9087e09a7c51653174a0&a=zbdq5"
+ ],
+ "福建经济": [
+  "http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8"
+ ],
+ "福建综合": [
+  "http://183.250.156.180:9999/newlive/live/hls/19/live.m3u8",
+  "http://107.150.60.122:88/applive/fjzh.m3u8?u=104.28.215.70&t=1796389022&k=e9c2710d55f2bd8ccfd7642d482a27c5&a=zbdq5"
+ ],
+ "第一财经": [
+  "http://173.208.128.194:82/live/dycj.m3u8?jsbt=1796388971&jsbk=a5b2163f644b3d85773dd6f6635eb909",
+  "http://a1live.livecdn.yicai.com/live/radio_tv.m3u8"
+ ],
+ "纬来体育台": [
+  "http://50.7.233.114:8278/videolandsport/playlist.m3u8"
+ ],
+ "纬来电影台": [
+  "http://50.7.233.114:8278/videolandmovie/playlist.m3u8"
+ ],
+ "纬来精彩台": [
+  "http://61.221.215.25:8800/hls/48/index.m3u8"
+ ],
+ "纬来育乐台": [
+  "https://www.catvod.com/backup.m3u8"
+ ],
+ "绍兴新闻综合": [
+  "https://l.cztvcloud.com/channels/lantian/sxchannel04/1080p.m3u8"
+ ],
+ "缙云新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8"
+ ],
+ "缙云综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?"
+ ],
+ "舒兰新闻综合": [
+  "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585"
+ ],
+ "舟山新闻综合": [
+  "https://ali-xwl.cztv.com/live/zhoushands.m3u8"
+ ],
+ "航拍中国第一季": [
+  "http://newcntv.qcloudcdn.com/asp/hls/4000/0303000a/3/default/8edf3fb6a69148ea9a7dc0b5a9d99fdb/4000.m3u8"
+ ],
+ "航拍中国第三季": [
+  "http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/18a8a559464448dbaf60d33913e09aea/1200.m3u8"
+ ],
+ "航拍中国第二季": [
+  "http://newcntv.qcloudcdn.com/asp/hls/4000/0303000a/3/default/2bdfdad540b342f592f9817cb7f3b79a/4000.m3u8"
+ ],
+ "苍南新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed?"
+ ],
+ "苍南新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8"
+ ],
+ "苏州4k": [
+  "https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8"
+ ],
+ "苏州文化生活": [
+  "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8"
+ ],
+ "苏州新闻综合": [
+  "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
+ ],
+ "苏州生活资讯": [
+  "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8"
+ ],
+ "苏州电影娱乐": [
+  "https://live-auth.51kandianshi.com/szgd/csztv4.m3u8"
+ ],
+ "苏州社会经济": [
+  "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8"
+ ],
+ "荆门新闻综合": [
+  "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+  "https://jingmen-live21.cjyun.org/10101/s10101-jmnews.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-9bbdf1e961c3ba64dcd8d00f6d5dfff0"
+ ],
+ "荣昌综合": [
+  "http://183.64.181.25:40023/rongchang01.m3u8"
+ ],
+ "荥经综合": [
+  "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8",
+  "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8"
+ ],
+ "营山电视台": [
+  "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd"
+ ],
+ "萧山新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?"
+ ],
+ "萧山新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl"
+ ],
+ "萧山生活": [
+  "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed"
+ ],
+ "萧山综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed"
+ ],
+ "衢州新闻综合": [
+  "https://ali-xwl.cztv.com/live/quzhouds.m3u8"
+ ],
+ "衢江新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8"
+ ],
+ "诸暨新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8"
+ ],
+ "诸暨新闻综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed"
+ ],
+ "象山新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?"
+ ],
+ "象山综合": [
+  "http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39",
+  "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed"
+ ],
+ "赣州新闻综合": [
+  "https://p8.vzan.com/slowlive/951727839795873617/live.m3u8?zbid=983533065&tpid=1396076621"
+ ],
+ "辉南新闻综合": [
+  "http://stream5.jlntv.cn/hn/sd/live.m3u8"
+ ],
+ "辽宁北方": [
+  "http://63.141.230.178:88/applive/lnbf.m3u8?u=104.28.215.70&t=1796389024&k=883dff5adafbaf53085b94ed0f9e5bcd&a=zbdq5"
+ ],
+ "辽宁影视": [
+  "http://63.141.230.178:88/applive/lnys.m3u8?u=104.28.215.70&t=1796389026&k=b814a72ec582a79721ab25d36c81fd86&a=zbdq5"
+ ],
+ "辽宁生活": [
+  "http://63.141.230.178:88/applive/lnsh.m3u8?u=104.28.215.70&t=1796389026&k=8b5be61f4bbccbc306e8a8bc9438ec96&a=zbdq5"
+ ],
+ "辽宁都市": [
+  "https://ls.qingting.fm/live/1099/64k.m3u8",
+  "http://63.141.230.178:88/applive/lnds.m3u8?u=104.28.215.70&t=1796389024&k=d174b0314eb6cb536383f8480c3681bd&a=zbdq5"
+ ],
+ "通化县综合": [
+  "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild"
+ ],
+ "遂昌综合": [
+  "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed"
+ ],
+ "那坡综合": [
+  "https://lives.myun.tv/live/ljkp2890.m3u8"
+ ],
+ "都安综合": [
+  "https://lives.myun.tv/live/lgo97185.m3u8"
+ ],
+ "都市剧场": [
+  "http://198.204.233.130:82/live/dsjc.m3u8?jsbt=1796388971&jsbk=32e1365e5138d7a4a676ac8c67148374",
+  "http://69.197.146.138:82/live/dsjc.m3u8?jsbt=1796389021&jsbk=597a44b05451e5f69119d28cb62a8b67&from=zbdq5"
+ ],
+ "重庆汽摩": [
+  "http://198.204.233.130:82/live/cqqm.m3u8?jsbt=1796389019&jsbk=b54e2ae9802070d969cd9d84b7e65fe8&from=zbdq5",
+  "http://198.204.228.218:82/live/cqqm.m3u8?jsbt=1796388971&jsbk=046faf65a63ee069a122bae4dbaa2d4c"
+ ],
+ "金华新闻综合": [
+  "https://ali-xwl.cztv.com/live/jinhuads.m3u8",
+  "https://l.cztvcloud.com/channels/lantian/sxchannel07/1080p.m3u8"
+ ],
+ "金堂电视台": [
+  "http://p8.vzan.com/slowlive/188010566442385577/live.m3u8",
+  "http://live.jtxwzx.com.cn/jtdst/hd/live.m3u8"
+ ],
+ "金川乡村": [
+  "http://139.203.180.9:90/live/jcxc.m3u8",
+  "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd"
+ ],
+ "金川新闻综合": [
+  "http://139.203.180.9:90/live/zhxw.m3u8",
+  "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd"
+ ],
+ "金鹰卡通": [
+  "http://107.150.35.234:88/applive/mkt.m3u8?u=120.87.243.59&t=1796389278&k=5caac966216852201e1388e37271f787&a=cdnwh90",
+  "http://124.228.160.3:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "金鹰纪实": [
+  "http://183.11.239.36:808/hls/171/index.m3u8",
+  "http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv"
+ ],
+ "钱江都市": [
+  "http://112.26.214.2:4000/zj_qianjiangdushi/playlist.m3u8"
+ ],
+ "铜梁综合": [
+  "http://183.64.174.171:40123/ch1.m3u8"
+ ],
+ "铜陵新闻综合": [
+  "https://ls.qingting.fm/live/21303/64k.m3u8",
+  "https://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747"
+ ],
+ "长子综合": [
+  "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd"
+ ],
+ "长白山电视台": [
+  "http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild"
+ ],
+ "陕西1套": [
+  "http://112.46.85.60:8009/hls/18/index.m3u8"
+ ],
+ "雅安雨城": [
+  "https://m3u8channel-yc.yunxya.com/nmip-media/channellive/channel100103/playlist.m3u8"
+ ],
+ "青川综合": [
+  "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8"
+ ],
+ "青田电视": [
+  "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed"
+ ],
+ "靖天卡通台": [
+  "http://4gtv.cnlive.club/channel/3ed78a45/index.m3u8?q=1782639885837"
+ ],
+ "靖天戏剧台": [
+  "http://4gtv.cnlive.club/channel/3f07b409/index.m3u8?q=1782639885837"
+ ],
+ "靖天日本台": [
+  "http://4gtv.cnlive.club/channel/3f1816f7/index.m3u8?q=1782639885837"
+ ],
+ "靖天映画": [
+  "http://4gtv.cnlive.club/channel/n610faa83/index.m3u8?q=1782639885837"
+ ],
+ "靖天电影台": [
+  "http://4gtv.cnlive.club/channel/3fcf6ae8/index.m3u8?q=1782639885837"
+ ],
+ "靖天综合台": [
+  "http://4gtv.cnlive.club/channel/3f6ecb92/index.m3u8?q=1782639885837"
+ ],
+ "靖天育乐台": [
+  "http://4gtv.cnlive.club/channel/3f7d0a6e/index.m3u8?q=1782639885837"
+ ],
+ "靖天资讯台": [
+  "http://4gtv.cnlive.club/channel/3fae463b/index.m3u8?q=1782639885837"
+ ],
+ "靖宇综合": [
+  "http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild"
+ ],
+ "靖洋戏剧台": [
+  "http://4gtv.cnlive.club/channel/48117ce7/index.m3u8?q=1782639885837"
+ ],
+ "音乐之声": [
+  "http://a.live.hnradio.com/yypd/radio120k_yypd.m3u8?auth_key=1588751172-0-0-d97b858279c1c86650172b9913ea4af2"
+ ],
+ "麻城综合": [
+  "https://video.yscxy.cn:8888/mctv1.m3u8"
+ ],
+ "黑龙江少儿": [
+  "http://112.99.195.122:65000/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "https://ls.qingting.fm/live/4972/64k.m3u8"
+ ],
+ "黑龙江影视": [
+  "http://112.99.193.34:9901/tsfile/live/1025_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0",
+  "http://112.99.195.122:65000/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "黑龙江文体": [
+  "http://112.99.195.122:65000/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "黑龙江新闻法治": [
+  "http://112.99.195.122:65000/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "https://ls.qingting.fm/live/4974/64k.m3u8"
+ ],
+ "黑龙江都市": [
+  "http://112.99.195.122:65000/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "http://112.99.193.34:9901/tsfile/live/1027_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0"
+ ],
+ "龙井综合": [
+  "http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild"
+ ],
+ "龙华偶像": [
+  "http://8.fast.hidns.vip/163189/lhox"
+ ],
+ "龙华戏剧": [
+  "https://8.fast.hidns.vip/163189/lhxj"
+ ],
+ "龙华洋片": [
+  "https://8.fast.hidns.vip/163189/lhyp"
+ ],
+ "龙华电影": [
+  "http://8.fast.hidns.vip/163189/lhdy"
+ ],
+ "龙华经典": [
+  "http://8.fast.hidns.vip/163189/lhjd"
+ ],
+ "龙泉新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?"
+ ],
+ "龙游新闻": [
+  "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8"
+ ],
+ "龙游新闻综合": [
+  "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8"
+ ],
+ "龙游生活娱乐": [
+  "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed"
+ ]
+}

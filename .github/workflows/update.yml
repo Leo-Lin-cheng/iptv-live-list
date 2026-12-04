@@ -57,7 +57,19 @@ jobs:
           git add live.m3u lines.json stats.json
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
-          else
-            git commit -m "自动更新 $(date -u '+%Y-%m-%d %H:%M UTC') | $(grep -c '^#EXTINF' live.m3u) 频道"
-            git push
+            exit 0
           fi
+          git commit -m "自动更新 $(date -u '+%Y-%m-%d %H:%M UTC') | $(grep -c '^#EXTINF' live.m3u) 频道"
+          # 推送重试：应对并发运行或远端有新提交的情况
+          for i in 1 2 3 4; do
+            if git push origin HEAD:main; then
+              echo "推送成功（第 $i 次尝试）"
+              exit 0
+            fi
+            echo "推送被拒，第 $i 次重试…"
+            git fetch origin main
+            git rebase --autostash origin/main || git rebase --abort || true
+            sleep 5
+          done
+          echo "推送最终失败"
+          exit 1
