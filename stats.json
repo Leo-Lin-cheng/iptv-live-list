@@ -1,16 +1,22 @@
 {
-  "generated_at": "2026-12-04 13:21:37 UTC",
-  "source": "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u",
-  "entries_in_source": 3956,
-  "unique_urls": 3868,
-  "playable": 1457,
-  "playable_pct": 37.7,
-  "channels": 427,
-  "channels_with_backup": 175,
-  "line_count_distribution": {
-    "1": 252,
-    "2": 175
+  "generated_at": "2026-12-04 14:01:18 UTC",
+  "pools": [
+    "CCSH",
+    "vbskycn",
+    "Guovin",
+    "ssili126"
+  ],
+  "channels_in_pool": 1182,
+  "channels_output": 457,
+  "channels_no_line": 725,
+  "cn_hosts": 291,
+  "channels_with_cn_line": 344,
+  "uris_distribution": {
+    "1": 238,
+    "2": 116,
+    "3": 103
   },
+  "total_uris": 779,
   "key_channels_present": [
     "CCTV1",
     "CCTV2",
@@ -38,5 +44,14 @@
     "广东卫视"
   ],
   "key_channels_missing": [],
-  "runtime_seconds": 642.8
+  "key_channels_with_cn": [
+    "CCTV5+",
+    "CCTV10",
+    "CCTV13",
+    "浙江卫视",
+    "东方卫视",
+    "北京卫视",
+    "广东卫视"
+  ],
+  "runtime_seconds": 946.3
 }
