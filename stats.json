@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04 13:04:46 UTC",
+  "generated_at": "2026-12-04 13:21:37 UTC",
   "source": "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u",
-  "entries_in_source": 4140,
-  "unique_urls": 4063,
-  "playable": 1477,
-  "playable_pct": 36.4,
-  "channels": 438,
-  "channels_with_backup": 179,
+  "entries_in_source": 3956,
+  "unique_urls": 3868,
+  "playable": 1457,
+  "playable_pct": 37.7,
+  "channels": 427,
+  "channels_with_backup": 175,
   "line_count_distribution": {
-    "1": 259,
-    "2": 179
+    "1": 252,
+    "2": 175
   },
   "key_channels_present": [
     "CCTV1",
@@ -38,5 +38,5 @@
     "广东卫视"
   ],
   "key_channels_missing": [],
-  "runtime_seconds": 688.2
+  "runtime_seconds": 642.8
 }
