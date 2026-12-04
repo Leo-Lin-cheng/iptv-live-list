@@ -261,12 +261,14 @@ def channel_worker(item):
 
     good = []
     tried = 0
+    seen_final = set()      # 不同原始源可能 302 到同一个最终地址，必须去重
     for prio, u in cand:
         if tried >= MAX_TRY_PER_CH or len(good) >= MAX_URIS:
             break
         tried += 1
         ok, final, why = verify(u)
-        if ok:
+        if ok and final not in seen_final:
+            seen_final.add(final)
             h, cc = host_of[u]
             good.append({'url': final, 'country': cc, 'host': h})
 
