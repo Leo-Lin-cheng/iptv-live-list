@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-04 14:22:11 UTC",
+  "generated_at": "2026-12-04 21:44:44 UTC",
   "pools": [
     "CCSH",
     "vbskycn",
     "Guovin",
     "ssili126"
   ],
-  "channels_in_pool": 1182,
-  "channels_output": 471,
-  "channels_no_line": 711,
+  "channels_in_pool": 1175,
+  "channels_output": 447,
+  "channels_no_line": 728,
   "cn_hosts": 292,
-  "channels_with_cn_line": 353,
+  "channels_with_cn_line": 330,
   "uris_distribution": {
-    "1": 238,
-    "2": 117,
+    "1": 216,
+    "2": 115,
     "3": 116
   },
-  "total_uris": 820,
+  "total_uris": 794,
   "key_channels_present": [
     "CCTV1",
     "CCTV2",
@@ -47,10 +47,12 @@
   "key_channels_with_cn": [
     "CCTV5+",
     "CCTV10",
+    "CCTV12",
     "CCTV13",
     "浙江卫视",
+    "东方卫视",
     "北京卫视",
     "广东卫视"
   ],
-  "runtime_seconds": 1037.1
+  "runtime_seconds": 1061.2
 }
