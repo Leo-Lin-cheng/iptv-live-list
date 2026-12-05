@@ -6,10 +6,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV1.png",
   "number": "001",
   "uris": [
-   "http://107.150.60.122:88/applive/cctv1.m3u8?u=104.28.247.70&t=1796465785&k=2713408f975d3dd9493a88883c2e1405&a=zbdq6",
-   "http://204.12.241.18:82/live/cctv1md.m3u8?jsbt=1796465787&jsbk=3fb477e57993f6013a36e4addcfa2da4&from=cdnwh89",
-   "http://204.12.241.18:82/live/cctv1md.m3u8?jsbt=1796465788&jsbk=ef7187ef471db7e01fb21b5ba451c025&from=zbdq4",
-   "http://204.12.241.18:82/live/cctv1md.m3u8?jsbt=1796465792&jsbk=c0580a0479afcb1a79896e19d7facfe4&from=cdnwh90"
+   "http://107.150.60.122:88/applive/cctv1.m3u8?u=20.115.78.52&t=1796466057&k=b586e4e98d42743e7f5ef9b5050a6ed4&a=zbdq6",
+   "http://204.12.241.18:82/live/cctv1md.m3u8?jsbt=1796466057&jsbk=2ed3dd4dbca66847f0f1b33523faecf6&from=cdnwh89",
+   "http://204.12.241.18:82/live/cctv1md.m3u8?jsbt=1796466057&jsbk=2ed3dd4dbca66847f0f1b33523faecf6&from=zbdq4",
+   "http://204.12.241.18:82/live/cctv1md.m3u8?jsbt=1796466057&jsbk=2ed3dd4dbca66847f0f1b33523faecf6&from=cdnwh90"
   ]
  },
  {
@@ -19,10 +19,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV2.png",
   "number": "002",
   "uris": [
-   "http://107.150.50.82:82/live/cctv2.m3u8?jsbt=1796465792&jsbk=46dba75280d5f3d49e7dd9008ee825cb&from=zbdq6",
-   "http://107.150.50.82:82/live/cctv2.m3u8?jsbt=1796465793&jsbk=9e2268372a1bc4b92d2257fb12186f1a&from=zbdq6",
-   "http://204.12.241.18:82/live/cctv2md.m3u8?jsbt=1796465795&jsbk=c27f237348460708c08d2820a1cc3c56&from=cdnwh89",
-   "http://204.12.241.18:82/live/cctv2md.m3u8?jsbt=1796465797&jsbk=a067655e5c32aa1cb18e5a5b8b0ff80d&from=cdnwh89"
+   "http://107.150.50.82:82/live/cctv2.m3u8?jsbt=1796466060&jsbk=a134c9c90895a53d8676b090b52090fd&from=zbdq6",
+   "http://204.12.241.18:82/live/cctv2md.m3u8?jsbt=1796466060&jsbk=1dcf325d04f3aebdc7f002a9711fdffe&from=cdnwh89",
+   "http://69.30.254.58:82/live/cctv2.m3u8?jsbt=1796466060&jsbk=e082ba8355dfa4331d83d81645e7cd3e&from=cdnwh93",
+   "http://192.187.115.106:82/live/cctv2md.m3u8?jsbt=1796466061&jsbk=c55d67350c61212d6c56e6d810539b6d&from=zbdq7"
   ]
  },
  {
@@ -32,10 +32,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV3.png",
   "number": "003",
   "uris": [
-   "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "https://piccpndali.v.myalicdn.com/audio/cctv3_2.m3u8",
-   "http://107.150.50.82:82/live/cctv3.m3u8?jsbt=1796465818&jsbk=e62da6d6f5c8b41eace69f3450a7aec0&from=zbdq6",
-   "http://107.150.50.82:82/live/cctv3.m3u8?jsbt=1796465820&jsbk=391f860184262676bc863c32df36f12e&from=zbdq6"
+   "http://107.150.50.82:82/live/cctv3.m3u8?jsbt=1796466081&jsbk=0b46bd23e0461c305142bfb1da5518df&from=zbdq6",
+   "http://204.12.242.162:82/live/cctv3.m3u8?jsbt=1796466082&jsbk=1c24eba356b42a74d904a77dd93205c3&from=cdnwh89",
+   "http://69.30.254.58:82/live/cctv3.m3u8?jsbt=1796466082&jsbk=61789a39a5c1c5cfc4d7c27a9e9eb154&from=cdnwh93",
+   "http://192.187.98.98:82/live/cctv3md.m3u8?jsbt=1796466082&jsbk=6b676ea521b5c83d127468e6204858b6&from=zbdq7"
   ]
  },
  {
@@ -45,10 +45,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV4.png",
   "number": "004",
   "uris": [
-   "http://107.150.50.82:82/live/cctv4.m3u8?jsbt=1796465787&jsbk=6da3ca78393867904f9af660c1dc4950&from=zbdq6",
-   "http://204.12.242.162:82/live/cctv4.m3u8?jsbt=1796465788&jsbk=92f722ea23e6d6f29bb71528eefbb691&from=cdnwh89",
-   "http://69.197.181.106:88/applive/cctv4.m3u8?u=104.28.247.70&t=1796465790&k=0da85828be096553042a4dda2161efa6&a=cdnwh93",
-   "http://192.187.115.106:82/live/cctv4md.m3u8?jsbt=1796465791&jsbk=a0418239981f71d53e368fabfbf837a6&from=zbdq7"
+   "http://107.150.50.82:82/live/cctv4.m3u8?jsbt=1796466062&jsbk=3e63959a1a55c9815369b1ee7be2f0f1&from=zbdq6",
+   "http://204.12.242.162:82/live/cctv4.m3u8?jsbt=1796466062&jsbk=971d61c0658065c798e35b8f9ad37a35&from=cdnwh89",
+   "http://69.30.254.58:82/live/cctv4.m3u8?jsbt=1796466062&jsbk=9d55e868a0c96ee7b3f4f6d1d940928e&from=cdnwh93",
+   "http://192.187.115.106:82/live/cctv4md.m3u8?jsbt=1796466062&jsbk=851bbb5d5f65e186e5e6744c89021aa5&from=zbdq7"
   ]
  },
  {
@@ -60,8 +60,8 @@
   "uris": [
    "http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8",
    "http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8",
-   "http://142.54.162.26:82/live/cctv5md.m3u8?jsbt=1796465807&jsbk=bd692d80a7d581b6a06b1df288d08e46&from=zbdq6",
-   "http://192.187.123.50:82/live/cctv5.m3u8?jsbt=1796465814&jsbk=c5f038e27cb12f1f9997baf030d0498d&from=cdnwh93"
+   "http://107.150.52.50:82/live/cctv5.m3u8?jsbt=1796466083&jsbk=c3843d1ab6710c80136bb544f73cdaea&from=zbdq6",
+   "http://107.150.35.234:88/applive/mkt.m3u8?u=20.115.78.52&t=1796466084&k=98d6c005708c968698fa4528088cca51&a=cdnwh89"
   ]
  },
  {
@@ -71,10 +71,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV5+.png",
   "number": "006",
   "uris": [
-   "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://120.76.248.139/live/bfgd/4200000246.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0016_1.m3u8",
-   "http://142.54.168.234:88/applive/cctv5p.m3u8?u=104.28.247.70&t=1796465800&k=a87b564f2b354a288f756fd542ec56ce&a=zbdq6",
-   "http://142.54.168.234:88/applive/cctv5p.m3u8?u=104.28.247.70&t=1796465802&k=38c98a380af788a6eed0fbe6b44054f7&a=zbdq6"
+   "http://107.150.52.50:82/live/cctv5p.m3u8?jsbt=1796466087&jsbk=a52661ae0608ed672b11c0589e048fc0&from=zbdq6",
+   "http://107.150.35.234:88/applive/102.m3u8?u=20.115.78.52&t=1796466087&k=97ec66d70f071ad77824c60ee39197e6&a=tvzb0006"
   ]
  },
  {
@@ -86,8 +86,8 @@
   "uris": [
    "http://183.11.239.36:808/hls/94/index.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0006_1.m3u8",
-   "https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8",
-   "http://107.150.60.122:88/applive/cctv6.m3u8?u=104.28.247.70&t=1796465787&k=37884842c1a3a3bc657ad43dadeb0582&a=zbdq6"
+   "http://107.150.60.122:88/applive/cctv6.m3u8?u=20.115.78.52&t=1796466065&k=0f5f433c4fb57a1b0da1bcdc72243f7f&a=zbdq6",
+   "http://107.150.60.122:88/applive/cctv6.m3u8?u=20.115.78.52&t=1796466066&k=f1be586f7e27897c3f027aaf6d996c29&a=zbdq6"
   ]
  },
  {
@@ -99,8 +99,8 @@
   "uris": [
    "http://183.11.239.36:808/hls/25/index.m3u8",
    "http://183.129.255.66:8480/hls/8/index.m3u8",
-   "http://142.54.168.234:88/applive/cctv7.m3u8?u=104.28.247.70&t=1796465793&k=83ce19555356525ec66e7207086b5e05&a=zbdq6",
-   "http://69.197.181.106:88/applive/cctv7.m3u8?u=104.28.247.70&t=1796465801&k=4c243b478f2dc502f2a13209493dd8d6&a=cdnwh93"
+   "http://107.150.39.250:82/live/cctv7.m3u8?jsbt=1796466064&jsbk=63de0f6d471c032c3fa088f008e21ba7&from=zbdq6",
+   "http://204.12.207.154:88/applive/cctv7.m3u8?u=20.115.78.52&t=1796466065&k=b59b6f10acecd097ce3098169513d1a0&a=cdnwh89"
   ]
  },
  {
@@ -110,10 +110,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV8.png",
   "number": "009",
   "uris": [
-   "http://107.150.60.122:88/applive/cctv8.m3u8?u=104.28.247.70&t=1796465787&k=695c385401c7f404c22c4b4c6892fc92&a=zbdq6",
-   "http://107.150.60.122:88/applive/cctv8.m3u8?u=104.28.247.70&t=1796465788&k=34fbd5ac118b8fcae0b553fa66403de1&a=zbdq6",
-   "http://204.12.234.154:88/applive/yss.m3u8?u=120.87.243.59&t=1796465790&k=ee687f59cc7e859c042ebcc5a61be7d8&a=cdnwh89",
-   "http://204.12.241.18:82/live/cctv8md.m3u8?jsbt=1796465792&jsbk=2ea8284700e61cc14760769db72e1719&from=cdnwh89"
+   "http://107.150.60.122:88/applive/cctv8.m3u8?u=20.115.78.52&t=1796466061&k=f609b734914fef1347fe73b02dd0dddd&a=zbdq6",
+   "http://204.12.241.18:82/live/cctv8md.m3u8?jsbt=1796466062&jsbk=14775d083b8ea1c86accb7094f6e09ae&from=cdnwh89",
+   "http://69.30.242.162:82/live/cctv8.m3u8?jsbt=1796466062&jsbk=475c022a7bcf6758d93239f9a072e372&from=cdnwh93",
+   "http://107.150.52.50:82/live/cctv8k.m3u8?jsbt=1796466062&jsbk=deeeee194e3469f77c1125af520cfcf2&from=zbdq7"
   ]
  },
  {
@@ -123,10 +123,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV9.png",
   "number": "010",
   "uris": [
-   "https://piccpndali.v.myalicdn.com/audio/cctv9_2.m3u8",
-   "http://107.150.35.234:88/applive/cctv9.m3u8?u=104.28.247.70&t=1796465797&k=e603d9d0210389e138aa9269d6fab0cd&a=zbdq6",
-   "http://107.150.35.234:88/applive/cctv9.m3u8?u=104.28.247.70&t=1796465799&k=6ef08a456b3217283f99ee819316a0f5&a=zbdq6",
-   "http://173.208.164.58:82/live/cctv9.m3u8?jsbt=1796465806&jsbk=20a75675e5ce7050be14cfabe400390f&from=cdnwh93"
+   "http://107.150.35.234:88/applive/cctv9.m3u8?u=20.115.78.52&t=1796466079&k=60cc77848319165e463c7c10fd81ca13&a=zbdq6",
+   "http://107.150.35.234:88/applive/cctv9.m3u8?u=20.115.78.52&t=1796466080&k=e17f86f5c1b2ebac76862b5ecc8d7a6c&a=zbdq6",
+   "http://204.12.207.154:88/applive/cctv9.m3u8?u=20.115.78.52&t=1796466081&k=5567b8522a7b2b5a5b0c559b92273014&a=cdnwh89",
+   "http://173.208.164.58:82/live/cctv9.m3u8?jsbt=1796466081&jsbk=844ba14f5b5e9784287226f2a9eb8131&from=cdnwh93"
   ]
  },
  {
@@ -137,9 +137,9 @@
   "number": "011",
   "uris": [
    "http://58.54.146.106:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://107.150.35.234:88/applive/cctv10.m3u8?u=104.28.247.70&t=1796465786&k=fc4c98658badc5595b80d55695e0ca6b&a=zbdq6",
-   "http://107.150.35.234:88/applive/cctv10.m3u8?u=104.28.247.70&t=1796465788&k=439d1ea8136b334552f85dc212d60b18&a=zbdq6",
-   "http://204.12.242.162:82/live/cctv10.m3u8?jsbt=1796465790&jsbk=f72576d670b15f75705c23ca0a269f61&from=cdnwh89"
+   "http://107.150.35.234:88/applive/cctv10.m3u8?u=20.115.78.52&t=1796466062&k=266b75f5d66f79896550d9f5a7e3251d&a=zbdq6",
+   "http://107.150.35.234:88/applive/cctv10.m3u8?u=20.115.78.52&t=1796466063&k=07564d857c5deda4e42b17e48c0b839a&a=zbdq6",
+   "http://204.12.207.154:88/applive/cctv10.m3u8?u=20.115.78.52&t=1796466064&k=64f54e7fecbf5dba710f53f6cfb98e4f&a=cdnwh89"
   ]
  },
  {
@@ -151,8 +151,8 @@
   "uris": [
    "http://221.226.51.220:50081/newlive/live/hls/12/live.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0011_1.m3u8",
-   "http://107.150.35.234:88/applive/cctv11.m3u8?u=104.28.247.70&t=1796465792&k=e1584792d6f75efddf3a806d6a0e32f0&a=zbdq6",
-   "http://204.12.234.154:88/applive/mkt.m3u8?u=120.87.243.59&t=1796465793&k=86046ced7f13e32d71c610a3cf70d53c&a=tvzb0006"
+   "http://107.150.35.234:88/applive/cctv11.m3u8?u=20.115.78.52&t=1796466065&k=6d4a73573b02db9c913bc9c01f9311fe&a=zbdq6",
+   "http://107.150.35.234:88/applive/yss.m3u8?u=20.115.78.52&t=1796466066&k=7b3714990119371bbadc7a80ae50a877&a=cdnwh89"
   ]
  },
  {
@@ -164,8 +164,8 @@
   "uris": [
    "http://113.90.154.189:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://61.136.172.236:9901/tsfile/live/0012_1.m3u8",
-   "http://107.150.35.234:88/applive/cctv12.m3u8?u=104.28.247.70&t=1796465787&k=2e3e4508469cfd8dcd5b1a7f114ff39b&a=zbdq6",
-   "http://107.150.35.234:88/applive/cctv12.m3u8?u=104.28.247.70&t=1796465789&k=96c3682a9adeba35fd0195ded754ccbe&a=zbdq6"
+   "http://107.150.35.234:88/applive/cctv12.m3u8?u=20.115.78.52&t=1796466063&k=69c078f4e810a3ac71170a68841438b5&a=zbdq6",
+   "http://107.150.35.234:88/applive/yss.m3u8?u=20.115.78.52&t=1796466064&k=f47528ed51ff5a8061fd4eb1cf1e80f4&a=cdnwh89"
   ]
  },
  {
@@ -175,10 +175,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV13.png",
   "number": "014",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000067.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0013_1.m3u8",
    "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
-   "http://107.150.35.234:88/applive/cctv13.m3u8?u=104.28.247.70&t=1796465797&k=5bfc818837be8748c21061e9a167e4a8&a=zbdq6",
-   "http://107.150.35.234:88/applive/cctv13.m3u8?u=104.28.247.70&t=1796465798&k=0ebae00d418130bb8987f056ec7ffd50&a=zbdq6"
+   "http://107.150.35.234:88/applive/cctv13.m3u8?u=20.115.78.52&t=1796466066&k=9f6ab22879bcdee0ddce57b866ecfb30&a=zbdq6"
   ]
  },
  {
@@ -191,7 +191,7 @@
    "http://58.54.146.106:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://61.136.172.236:9901/tsfile/live/0014_1.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://107.150.35.234:88/applive/cctv14.m3u8?u=104.28.247.70&t=1796465788&k=866d0b85cdb354b1fc345746e7aff556&a=zbdq6"
+   "http://107.150.35.234:88/applive/cctv14.m3u8?u=20.115.78.52&t=1796466068&k=21c0ebf6b0501f0d97c34db04136f217&a=zbdq6"
   ]
  },
  {
@@ -202,9 +202,9 @@
   "number": "016",
   "uris": [
    "http://183.129.255.66:8480/hls/16/index.m3u8",
-   "https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8",
-   "http://107.150.60.122:88/applive/cctv15.m3u8?u=104.28.247.70&t=1796465798&k=09900b85fb2156e8fde5709dcb05b334&a=zbdq6",
-   "http://107.150.60.122:88/applive/cctv15.m3u8?u=104.28.247.70&t=1796465800&k=47c848777a89fd96eb37edccc30f2c88&a=zbdq6"
+   "http://204.12.234.154:88/applive/105.m3u8?u=20.115.78.52&t=1796466079&k=55ef3ef6a5cc3e43fd31f3bfdf54be46&a=tvzb0006",
+   "http://107.150.60.122:88/applive/cctv15.m3u8?u=20.115.78.52&t=1796466079&k=325020f00df91691049dcd6d5bfe6356&a=zbdq6",
+   "http://204.12.241.18:82/live/cctv15md.m3u8?jsbt=1796466079&jsbk=0e5a7ee41cbcc590be913a2646f93032&from=cdnwh89"
   ]
  },
  {
@@ -214,10 +214,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV16.png",
   "number": "017",
   "uris": [
-   "https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8",
-   "http://107.150.52.50:82/live/cctv16.m3u8?jsbt=1796465786&jsbk=7380c5277fde28baaf71ac2bcfdd4532&from=zbdq6",
-   "http://107.150.52.50:82/live/cctv16.m3u8?jsbt=1796465788&jsbk=fcec20171b33a79bcec323d6f8377f7e&from=zbdq6",
-   "http://204.12.207.154:88/applive/cctv16.m3u8?u=104.28.247.70&t=1796465790&k=6099df4beffbffd76faa507cc82e8324&a=cdnwh89"
+   "http://107.150.52.50:82/live/cctv16.m3u8?jsbt=1796466057&jsbk=c679593d45edd0f21630009c1b0461c9&from=zbdq6",
+   "http://204.12.207.154:88/applive/cctv16.m3u8?u=20.115.78.52&t=1796466057&k=868e4fbebb313816baf58054db4d99f7&a=cdnwh89",
+   "http://173.208.164.58:82/live/cctv16.m3u8?jsbt=1796466057&jsbk=41ab5bf0cc1c0eb79e7932f12e727480&from=cdnwh93",
+   "http://107.150.35.234:88/applive/mkt.m3u8?u=20.115.78.52&t=1796466058&k=64a6c6da9a12fde1f18f6838e3b62b8a&a=tvzb0007"
   ]
  },
  {
@@ -227,10 +227,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png",
   "number": "018",
   "uris": [
-   "http://107.150.60.122:88/applive/cctv17.m3u8?u=104.28.247.70&t=1796465786&k=8a8234fb0b4612687c307c8fb0003049&a=zbdq6",
-   "http://107.150.60.122:88/applive/cctv17.m3u8?u=104.28.247.70&t=1796465788&k=9f3ad1d35ee27e1397c749132169f4a4&a=zbdq6",
-   "http://204.12.207.154:88/applive/cctv17.m3u8?u=104.28.247.70&t=1796465789&k=71e4574c80829c353071edddae66463b&a=cdnwh89",
-   "http://204.12.234.154:88/applive/yss.m3u8?u=120.87.243.59&t=1796465791&k=4d5d511b60b751f8478c713146387470&a=cdnwh89"
+   "http://107.150.60.122:88/applive/cctv17.m3u8?u=20.115.78.52&t=1796466060&k=c4bb48cc4d4dd693651d8d13ddd582be&a=zbdq6",
+   "http://204.12.207.154:88/applive/cctv17.m3u8?u=20.115.78.52&t=1796466060&k=c38d1768b8b2241762bae5d5e0a1bef4&a=cdnwh89",
+   "http://173.208.164.58:82/live/cctv17.m3u8?jsbt=1796466060&jsbk=d74658ee83d4f6b7e3914a123ba02f88&from=cdnwh93",
+   "http://192.151.150.154:88/applive/cctv17.m3u8?u=20.115.78.52&t=1796466061&k=3d4abccf74c8fcea3bd0dbbd874793fb&a=zbdq7"
   ]
  },
  {
@@ -241,8 +241,9 @@
   "number": "019",
   "uris": [
    "http://61.136.172.236:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
-   "http://142.54.168.234:88/applive/hnws.m3u8?u=104.28.247.70&t=1796465800&k=289b4e5727827ddbc705264ba833e29c&a=zbdq6"
+   "http://107.150.39.250:82/live/hnws.m3u8?jsbt=1796466078&jsbk=2c32f72d0347704ab533c0a6b5b85851&from=zbdq6",
+   "http://69.197.146.146:82/live/hnws.m3u8?jsbt=1796466078&jsbk=4bc1dfe550fd9fbfa66b1f15ebdc368d&from=cdnwh89",
+   "http://69.197.146.146:82/live/hnws.m3u8?jsbt=1796466079&jsbk=288c4e5c190e0cb1b14c509381dc933f&from=cdnwh89"
   ]
  },
  {
@@ -266,9 +267,8 @@
   "number": "021",
   "uris": [
    "http://58.56.162.102:4466/newlive/live/hls/19/live.m3u8",
-   "http://142.54.179.26:88/applive/jsws.m3u8?u=104.28.247.70&t=1796465805&k=c1d71bd37461e603b074741f82c00b0d&a=zbdq6",
-   "http://69.30.246.194:82/live/jsws.m3u8?jsbt=1796465806&jsbk=4a247f2adb8e048afcbbdc5b9b8e69a4&from=cdnwh89",
-   "http://69.30.246.194:82/live/jsws.m3u8?jsbt=1796465808&jsbk=6c7deefdf509c9084a4761ff6fa32de6&from=cdnwh89"
+   "http://142.54.179.26:88/applive/jsws.m3u8?u=20.115.78.52&t=1796466081&k=8cd058941e648c8682a5c41b85fb89da&a=zbdq6",
+   "http://192.151.150.154:88/applive/jsws.m3u8?u=20.115.78.52&t=1796466081&k=8d786f1937d9b4adf591a14e48c00af1&a=cdnwh89"
   ]
  },
  {
@@ -290,8 +290,9 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/北京卫视.png",
   "number": "023",
   "uris": [
-   "http://63.141.250.98:82/live/bjws.m3u8?jsbt=1796465826&jsbk=c7a4d9aba374c72bed9c690842dc8fb5&from=zbdq6",
-   "http://204.12.221.218:82/live/bjws.m3u8?jsbt=1796465828&jsbk=310172377bfc65fd59641b3be9ba6ef0&from=cdnwh89"
+   "http://120.76.248.139/live/bfgd/4200000083.m3u8",
+   "http://69.30.254.58:82/live/bjws.m3u8?jsbt=1796466101&jsbk=d24dde35d501f3d08c83de68a9cd3829&from=zbdq6",
+   "http://204.12.221.218:82/live/bjws.m3u8?jsbt=1796466101&jsbk=fe5ed61732fdc0218a76f785f563e8f5&from=cdnwh89"
   ]
  },
  {
@@ -302,7 +303,9 @@
   "number": "024",
   "uris": [
    "http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://142.54.179.26:88/applive/gdws.m3u8?u=104.28.247.70&t=1796465836&k=fb643caf234e5845e4ea99bf3a0d81de&a=zbdq6"
+   "http://120.76.248.139/live/bfgd/4200000092.m3u8",
+   "http://142.54.179.26:88/applive/gdws.m3u8?u=20.115.78.52&t=1796466101&k=ee05ef2fdb9e78ebdd4270ead242af73&a=zbdq6",
+   "http://69.30.254.58:82/live/gdws.m3u8?jsbt=1796466101&jsbk=a6f1df58c79d1b086e06dad3e679816f&from=cdnwh89"
   ]
  },
  {
@@ -313,9 +316,9 @@
   "number": "025",
   "uris": [
    "http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://120.76.248.139/live/bfgd/4200000100.m3u8",
    "http://221.226.51.220:50081/newlive/live/hls/37/live.m3u8",
-   "http://61.136.172.236:9901/tsfile/live/0126_1.m3u8",
-   "http://61.136.172.236:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://61.136.172.236:9901/tsfile/live/0126_1.m3u8"
   ]
  },
  {
@@ -338,8 +341,8 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png",
   "number": "027",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000099.m3u8",
    "http://183.11.239.36:808/hls/43/index.m3u8",
-   "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0131_1.m3u8"
   ]
@@ -352,9 +355,9 @@
   "number": "028",
   "uris": [
    "http://60.187.246.34:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://63.141.250.98:82/live/tjws.m3u8?jsbt=1796465795&jsbk=238143f197def20411d664fc3669c2bc&from=zbdq6",
-   "http://204.12.242.162:82/live/tjws.m3u8?jsbt=1796465797&jsbk=30e86e6db2da9c57c20228ceef8d0b7e&from=cdnwh89",
-   "http://204.12.242.162:82/live/tjws.m3u8?jsbt=1796465799&jsbk=c60d595ec2c19adab64e73813a4959d6&from=zbdq7"
+   "http://69.30.242.162:82/live/tjws.m3u8?jsbt=1796466078&jsbk=a79fa3c809074951955b026f249587b1&from=zbdq6",
+   "http://204.12.242.162:82/live/tjws.m3u8?jsbt=1796466078&jsbk=a3c8c5228ae8249328f39aedc6f361bc&from=cdnwh89",
+   "http://204.12.242.162:82/live/tjws.m3u8?jsbt=1796466078&jsbk=a3c8c5228ae8249328f39aedc6f361bc&from=zbdq7"
   ]
  },
  {
@@ -366,8 +369,8 @@
   "uris": [
    "http://49.66.187.254:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://60.187.246.34:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://107.150.55.138:88/applive/scws.m3u8?u=104.28.247.70&t=1796465806&k=9179a868d63a632f841cdd15971fb005&a=zbdq6",
-   "http://204.12.242.162:82/live/scws.m3u8?jsbt=1796465808&jsbk=8d632bc28ce04aad4758e43e777af1b5&from=zbdq7"
+   "http://107.150.55.138:88/applive/scws.m3u8?u=20.115.78.52&t=1796466095&k=26a8d4a851d9fc64e99b9ec046040324&a=zbdq6",
+   "http://204.12.242.162:82/live/scws.m3u8?jsbt=1796466095&jsbk=6f1dd8f52dfaf49cd151f1b47e08991e&from=zbdq7"
   ]
  },
  {
@@ -377,6 +380,7 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/湖北卫视.png",
   "number": "030",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000102.m3u8",
    "http://183.11.239.36:808/hls/46/index.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0132_1.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0"
@@ -412,10 +416,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/黑龙江卫视.png",
   "number": "033",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000095.m3u8",
    "http://183.11.239.36:808/hls/48/index.m3u8",
    "http://218.13.170.98:9901/tsfile/live/1006_1.m3u8",
-   "http://221.226.51.220:50081/newlive/live/hls/31/live.m3u8",
-   "http://58.56.162.102:4466/newlive/live/hls/27/live.m3u8"
+   "http://221.226.51.220:50081/newlive/live/hls/31/live.m3u8"
   ]
  },
  {
@@ -426,8 +430,8 @@
   "number": "034",
   "uris": [
    "http://222.71.55.147:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://107.150.39.250:82/live/snws.m3u8?jsbt=1796465814&jsbk=95e379404f17b7d532bfd36e26cb2486&from=zbdq6",
-   "http://192.187.126.162:82/live/snws.m3u8?jsbt=1796465815&jsbk=494c242bb855095e5a63bb4562dc1c2d&from=zbdq7"
+   "http://107.150.39.250:82/live/snws.m3u8?jsbt=1796466085&jsbk=bc32ed28698493611c1a777bf10a9a70&from=zbdq6",
+   "http://192.187.126.162:82/live/snws.m3u8?jsbt=1796466086&jsbk=10fa82646930ebb3d5e03c5d372e2df8&from=zbdq7"
   ]
  },
  {
@@ -437,6 +441,7 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png",
   "number": "035",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000483.m3u8",
    "http://221.226.51.220:50081/newlive/live/hls/20/live.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0137_1.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0"
@@ -450,6 +455,7 @@
   "number": "036",
   "uris": [
    "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://120.76.248.139/live/bfgd/4200000098.m3u8",
    "http://183.11.239.36:808/hls/44/index.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0138_1.m3u8"
   ]
@@ -461,6 +467,7 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/河北卫视.png",
   "number": "037",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000108.m3u8",
    "http://183.11.239.36:808/hls/54/index.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0117_1.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0"
@@ -473,9 +480,9 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山西卫视.png",
   "number": "038",
   "uris": [
-   "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
-   "http://192.187.126.162:82/live/sxws.m3u8?jsbt=1796465806&jsbk=7c5f1d4256ec41e437408ecda7471967&from=zbdq6",
-   "http://204.12.207.154:88/applive/sxws.m3u8?u=104.28.247.70&t=1796465808&k=e2288276e0de347dec2f68a7def47b99&a=zbdq7"
+   "http://120.76.248.139/live/bfgd/4200000109.m3u8",
+   "http://192.187.126.162:82/live/sxws.m3u8?jsbt=1796466107&jsbk=7035bad5b39fd24cfd48b971653f5df9&from=zbdq6",
+   "http://204.12.207.154:88/applive/sxws.m3u8?u=20.115.78.52&t=1796466107&k=c972314ee191137d0131dddddc724434&a=zbdq7"
   ]
  },
  {
@@ -486,6 +493,7 @@
   "number": "039",
   "uris": [
    "http://120.198.95.220:9901/tsfile/live/1007_1.m3u8?key=txiptv",
+   "http://120.76.248.139/live/bfgd/4200000482.m3u8",
    "http://183.11.239.36:808/hls/52/index.m3u8",
    "http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
@@ -497,10 +505,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/贵州卫视.png",
   "number": "040",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000101.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0120_1.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://173.208.155.26:88/applive/gzws.m3u8?u=104.28.247.70&t=1796465820&k=222acbaaf2ee99ec7766423ee0be3695&a=zbdq6",
-   "http://173.208.155.26:88/applive/gzws.m3u8?u=104.28.247.70&t=1796465822&k=b7968f7631e6a4e44e6ad9315c3bd7c4&a=zbdq7"
+   "http://69.30.226.42:82/live/gzws.m3u8?jsbt=1796466084&jsbk=930532d59bbd44da9f9f650ac6e2e4e9&from=zbdq6"
   ]
  },
  {
@@ -510,10 +518,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广西卫视.png",
   "number": "041",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000116.m3u8",
    "http://183.11.239.36:808/hls/56/index.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0113_1.m3u8",
-   "http://61.136.172.236:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://198.204.240.250:82/live/gxws.m3u8?jsbt=1796465807&jsbk=17b637cf38b802d95f92bb7c5923f56f&from=zbdq6"
+   "http://61.136.172.236:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -525,8 +533,8 @@
   "uris": [
    "http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv",
    "http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://183.11.239.36:808/hls/119/index.m3u8",
-   "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8"
+   "http://120.76.248.139/live/bfgd/4200000119.m3u8",
+   "http://183.11.239.36:808/hls/119/index.m3u8"
   ]
  },
  {
@@ -536,8 +544,9 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/青海卫视.png",
   "number": "043",
   "uris": [
-   "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
-   "http://107.150.60.122:88/applive/qhws.m3u8?u=104.28.247.70&t=1796465825&k=709af15604e52fd9b688a78ca6cfca3f&a=zbdq6"
+   "http://120.76.248.139/live/bfgd/4200000111.m3u8",
+   "http://107.150.60.122:88/applive/qhws.m3u8?u=20.115.78.52&t=1796466086&k=5f8309e860c49fc78d0b3d09914e66fc&a=zbdq6",
+   "http://192.187.126.162:82/live/qhws.m3u8?jsbt=1796466086&jsbk=11956b9ceca0fd7d7d7e8bc34f72031c&from=zbdq7"
   ]
  },
  {
@@ -547,10 +556,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/宁夏卫视.png",
   "number": "044",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000118.m3u8",
    "http://183.11.239.36:808/hls/106/index.m3u8",
    "http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://192.187.126.162:82/live/nxws.m3u8?jsbt=1796465807&jsbk=aac69cbb9265d2b777c4304959cfd7c8&from=zbdq6"
+   "http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0"
   ]
  },
  {
@@ -563,7 +572,7 @@
    "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
    "http://222.71.55.147:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0",
    "http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://69.30.226.42:82/live/xjws.m3u8?jsbt=1796465796&jsbk=9ec5f285f1a60dec59581322f5ed6900&from=zbdq6"
+   "http://69.30.226.42:82/live/xjws.m3u8?jsbt=1796466082&jsbk=4580ccbcc582a53ea4583833e1c5e17c&from=zbdq6"
   ]
  },
  {
@@ -574,9 +583,9 @@
   "number": "046",
   "uris": [
    "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "http://120.76.248.139/live/bfgd/4200000121.m3u8",
    "http://222.71.55.147:85/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://107.150.60.122:88/applive/xzws.m3u8?u=104.28.247.70&t=1796465822&k=1c89ce11731b298e23add877c127e0f4&a=zbdq6"
+   "http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0"
   ]
  },
  {
@@ -586,10 +595,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/内蒙古卫视.png",
   "number": "047",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000110.m3u8",
    "http://183.11.239.36:808/hls/60/index.m3u8",
    "http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0"
+   "http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0"
   ]
  },
  {
@@ -599,10 +608,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/吉林卫视.png",
   "number": "048",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000097.m3u8",
    "http://183.11.239.36:808/hls/10/index.m3u8",
    "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv",
-   "http://61.136.172.236:9901/tsfile/live/0116_1.m3u8"
+   "http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv"
   ]
  },
  {
@@ -612,7 +621,9 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/海南卫视.png",
   "number": "049",
   "uris": [
-   "http://183.11.239.36:808/hls/124/index.m3u8"
+   "http://120.76.248.139/live/bfgd/4200000473.m3u8",
+   "http://183.11.239.36:808/hls/124/index.m3u8",
+   "http://204.12.221.218:82/live/lyws.m3u8?jsbt=1796466104&jsbk=549bf54705a88c7e1e308af9e928dd0e&from=cdnwh90"
   ]
  },
  {
@@ -635,8 +646,8 @@
   "uris": [
    "http://183.11.239.36:808/hls/17/index.m3u8",
    "http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8",
-   "http://69.30.251.138:88/applive/xmws.m3u8?u=104.28.247.70&t=1796465786&k=e39186c540855163323834382c2e7e19&a=zbdq7",
-   "http://69.30.251.138:88/applive/xmws.m3u8?u=104.28.247.70&t=1796465788&k=b34aa6214a0c89467cddf1dee8a07746&a=zbdq4"
+   "http://173.208.190.226:88/applive/xmws.m3u8?u=20.115.78.52&t=1796466063&k=d3547a2ae3b89a216a371b12ddf08286&a=zbdq7",
+   "http://173.208.190.226:88/applive/xmws.m3u8?u=20.115.78.52&t=1796466063&k=d3547a2ae3b89a216a371b12ddf08286&a=zbdq4"
   ]
  },
  {
@@ -646,9 +657,10 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/延边卫视.png",
   "number": "052",
   "uris": [
+   "http://120.76.248.139/live/bfgd/4200000117.m3u8",
    "http://gmxw.7766.org:808/hls/15/index.m3u8",
    "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
-   "https://srs.iyb983.cn/video/CYS/index.m3u8"
+   "https://stream2.jlntv.cn/jlyb/sd/live.m3u8"
   ]
  },
  {
@@ -681,8 +693,8 @@
   "uris": [
    "http://183.11.239.36:808/hls/7/index.m3u8",
    "http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "http://69.30.226.42:82/live/btws.m3u8?jsbt=1796465808&jsbk=739f3ed25ac13fdc4ebd8d684a1bc277&from=zbdq6",
-   "http://69.30.226.42:82/live/btws.m3u8?jsbt=1796465810&jsbk=09b091eb2f71a59dd3010c35cf9efd1f&from=zbdq7"
+   "http://69.30.226.42:82/live/btws.m3u8?jsbt=1796466067&jsbk=5f7236af08d0ccf5bc7ae70169bed4a3&from=zbdq6",
+   "http://69.30.226.42:82/live/btws.m3u8?jsbt=1796466067&jsbk=5f7236af08d0ccf5bc7ae70169bed4a3&from=zbdq7"
   ]
  },
  {
@@ -694,7 +706,8 @@
   "uris": [
    "http://110.72.84.44:808/hls/18/index.m3u8",
    "http://110.72.84.47:808/hls/18/index.m3u8",
-   "http://110.72.84.64:808/hls/18/index.m3u8"
+   "http://110.72.84.64:808/hls/18/index.m3u8",
+   "http://120.76.248.139/live/bfgd/4200000122.m3u8"
   ]
  },
  {
@@ -756,18 +769,8 @@
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/香港卫视.png",
   "number": "062",
   "uris": [
-   "https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8",
-   "https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2/index.m3u8?playHost=piccpndks.v.kcdnvip.com"
-  ]
- },
- {
-  "group": "广东",
-  "name": "佛山综合",
-  "title": "佛山综合",
-  "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/佛山综合.png",
-  "number": "063",
-  "uris": [
-   "http://120.87.4.26:80/PLTV/88888973/224/3221226668/10000100000000060000000002162264_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xhmE6pZfEV4YPwVKb17C5HQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601&icpid=88888973&from=4&hms_devid=383&prioritypopid=4&online=1796465803"
+   "https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2/index.m3u8?playHost=piccpndks.v.kcdnvip.com",
+   "https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8"
   ]
  },
  {
@@ -775,12 +778,12 @@
   "name": "南国都市",
   "title": "南国都市",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/南国都市.png",
-  "number": "064",
+  "number": "063",
   "uris": [
    "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
+   "http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8",
    "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
-   "https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8",
-   "https://tencentplaywebsite.gztv.com/live/nanguodushi.m3u8?txSecret=1a0c8398afb9f74f8a4a492cf02eb813&txTime=1a24148ba27"
+   "https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8"
   ]
  },
  {
@@ -788,12 +791,12 @@
   "name": "广东新闻",
   "title": "广东新闻",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东新闻.png",
-  "number": "065",
+  "number": "064",
   "uris": [
    "http://183.237.95.108:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=0&authid=0",
    "http://183.62.8.58:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://xhyx.gz.cn:1698/hls/63/index.m3u8",
-   "http://107.150.42.114:82/live/gdxw.m3u8?jsbt=1796465805&jsbk=26e44fc288dca9e063cad0c6333220f9&from=zbdq6"
+   "http://107.150.42.114:82/live/gdxw.m3u8?jsbt=1796466068&jsbk=02356bfff85b7198ddadb5ad4c9e39f5&from=zbdq6"
   ]
  },
  {
@@ -801,12 +804,12 @@
   "name": "广东民生",
   "title": "广东民生",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东民生.png",
-  "number": "066",
+  "number": "065",
   "uris": [
    "http://120.238.94.82:9901/tsfile/live/1011_1.m3u8?key=txiptv",
-   "http://112.89.65.21:80/PLTV/88888973/224/3221225720/10000100000000060000000000334144_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x4W8LfloN3W92DrvXeW/EDwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601&icpid=88888973&from=4&hms_devid=124&online=1796465805",
    "http://183.11.239.36:808/hls/18/index.m3u8",
-   "http://183.237.95.108:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=0&authid=0"
+   "http://183.237.95.108:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=0&authid=0",
+   "http://183.62.8.58:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
   ]
  },
  {
@@ -814,12 +817,12 @@
   "name": "广东珠江",
   "title": "广东珠江",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东珠江.png",
-  "number": "067",
+  "number": "066",
   "uris": [
    "http://121.9.14.195:50085/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://183.11.239.36:808/hls/83/index.m3u8",
-   "http://218.13.139.26:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://112.89.65.22:80/PLTV/88888973/224/3221226219/10000100000000060000000001339127_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x+CS96WyrUxGNCtCCya4wzgWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601&icpid=88888973&from=4&hms_devid=124&online=1796465819"
+   "http://107.150.42.114:82/live/gdzj.m3u8?jsbt=1796466083&jsbk=13960898c0dedb1caf296dece6b97c94&from=zbdq6",
+   "http://69.30.230.130:82/live/gdzj.m3u8?jsbt=1796466084&jsbk=ca7b9e8c732281af433896db114d4a32&from=cdnwh93"
   ]
  },
  {
@@ -827,7 +830,7 @@
   "name": "广州影视",
   "title": "广州影视",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州影视.png",
-  "number": "068",
+  "number": "067",
   "uris": [
    "http://xhyx.gz.cn:1698/hls/93/index.m3u8"
   ]
@@ -837,12 +840,12 @@
   "name": "广州新闻",
   "title": "广州新闻",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州新闻.png",
-  "number": "069",
+  "number": "068",
   "uris": [
    "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
+   "http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8",
    "http://xhyx.gz.cn:1698/hls/6/index.m3u8",
-   "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c2132074132a83&txTime=18d00acf487",
-   "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d217bd6cf85c93e3b47b96504cd2dc1c&txTime=18e6ff29019"
+   "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c2132074132a83&txTime=18d00acf487"
   ]
  },
  {
@@ -850,12 +853,12 @@
   "name": "广州综合",
   "title": "广州综合",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广州综合.png",
-  "number": "070",
+  "number": "069",
   "uris": [
    "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
+   "http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8",
    "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
-   "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e381ab098841a0badbf7e11f24143cf7&txTime=18e6ff43701",
-   "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487"
+   "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e381ab098841a0badbf7e11f24143cf7&txTime=18e6ff43701"
   ]
  },
  {
@@ -863,7 +866,7 @@
   "name": "汕头综合",
   "title": "汕头综合",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/汕头综合.png",
-  "number": "071",
+  "number": "070",
   "uris": [
    "http://xhyx.gz.cn:1698/hls/59/index.m3u8"
   ]
@@ -873,7 +876,7 @@
   "name": "汕尾文化生活",
   "title": "汕尾文化生活",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/汕尾文化生活.png",
-  "number": "072",
+  "number": "071",
   "uris": [
    "http://xhyx.gz.cn:1698/hls/61/index.m3u8"
   ]
@@ -883,7 +886,7 @@
   "name": "汕尾新闻综合",
   "title": "汕尾新闻综合",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/汕尾新闻综合.png",
-  "number": "073",
+  "number": "072",
   "uris": [
    "https://iswtv.swrtv.com/live/xwzhpd.m3u8"
   ]
@@ -893,7 +896,7 @@
   "name": "深圳电视剧频道",
   "title": "深圳电视剧频道",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳电视剧频道.png",
-  "number": "074",
+  "number": "073",
   "uris": [
    "http://183.11.239.36:808/hls/141/index.m3u8"
   ]
@@ -903,9 +906,9 @@
   "name": "天元围棋",
   "title": "天元围棋",
   "logo": "https://www.xn--rgv465a.top/tvlogo/天元围棋.png",
-  "number": "075",
+  "number": "074",
   "uris": [
-   "http://63.141.230.178:88/applive/gztywq.m3u8?u=104.28.247.70&t=1796465810&k=b4ba0153a08b79827c4a13997a920a69&a=cdnwh90"
+   "http://173.208.188.114:82/live/gztywq.m3u8?jsbt=1796466065&jsbk=2d18784ba4c1cbd33709994864b61333&from=cdnwh90"
   ]
  },
  {
@@ -913,10 +916,10 @@
   "name": "天津体育",
   "title": "天津体育",
   "logo": "https://www.xn--rgv465a.top/tvlogo/天津体育.png",
-  "number": "076",
+  "number": "075",
   "uris": [
-   "http://204.12.241.18:82/live/tjtv5.m3u8?jsbt=1796465810&jsbk=029f619a14560dd746333663973a7d1c",
-   "http://204.12.241.18:82/live/tjtv5.m3u8?jsbt=1796465812&jsbk=bd6869b00f61918600763f85300d6694&from=zbdq5"
+   "http://204.12.241.18:82/live/tjtv5.m3u8?jsbt=1796466065&jsbk=9c2ef88d173ff3dc06cd4bd1d750396b",
+   "http://204.12.241.18:82/live/tjtv5.m3u8?jsbt=1796466065&jsbk=9c2ef88d173ff3dc06cd4bd1d750396b&from=zbdq5"
   ]
  },
  {
@@ -924,7 +927,7 @@
   "name": "劲爆体育",
   "title": "劲爆体育",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png",
-  "number": "077",
+  "number": "076",
   "uris": [
    "http://120.238.94.82:9901/tsfile/live/1086_1.m3u8",
    "http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0"
@@ -935,12 +938,23 @@
   "name": "广东体育",
   "title": "广东体育",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东体育.png",
-  "number": "078",
+  "number": "077",
   "uris": [
    "http://120.238.94.82:9901/tsfile/live/1012_1.m3u8",
    "http://183.11.239.36:808/hls/2/index.m3u8",
    "http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://218.13.170.98:9901/tsfile/live/0019_1.m3u8"
+  ]
+ },
+ {
+  "group": "足球",
+  "name": "辽宁体育",
+  "title": "辽宁体育",
+  "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁体育.png",
+  "number": "078",
+  "uris": [
+   "http://120.76.248.139/live/bfgd/4200000611.m3u8",
+   "http://dassby.qqff.top:99/live/辽宁体育/index.m3u8"
   ]
  },
  {
@@ -952,8 +966,8 @@
   "uris": [
    "http://111.61.236.247:9081/hls/58/index.m3u8",
    "http://120.238.84.45:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "http://183.11.239.36:808/hls/133/index.m3u8",
-   "http://142.54.178.42:88/applive/fyzq.m3u8?u=104.28.247.70&t=1796465788&k=eb97c0e6edee5745dc71b5486df97f94&a=zbdq6"
+   "http://120.76.248.139/live/bfgd/4200000225.m3u8",
+   "http://183.11.239.36:808/hls/133/index.m3u8"
   ]
  },
  {
