@@ -2,9 +2,9 @@ name: 更新直播源
 
 on:
   schedule:
-    # 每小时第 7 分钟跑（避开整点高峰）
-    - cron: '7 * * * *'
-  workflow_dispatch:        # 支持手动触发
+    # 每 10 分钟跑一次（鉴权地址寿命约 2 小时，需要足够高的刷新频率兜底）
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
 
 concurrency:
   group: iptv-update
@@ -16,7 +16,7 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 50
 
     steps:
       - name: 拉取仓库
@@ -31,38 +31,38 @@ jobs:
         run: |
           echo "curl: $(curl --version | head -1)"
           python -V
+          date -u
 
-      - name: 合并多源池并验证（国内线路优先）
+      - name: 合并多源池并验证（永久型地址优先）
         env:
-          WORKERS: '48'
+          WORKERS: '56'
           SEG_TIMEOUT: '8'
-          MAX_TRY_PER_CH: '5'
-          MAX_URIS: '3'
+          MAX_TRY_PER_CH: '4'
+          MAX_URIS: '4'
         run: |
-          python scripts/flatten2.py
+          python scripts/flatten3.py
 
       - name: 显示结果
         run: |
           echo "===== stats.json ====="
           cat stats.json
           echo
-          echo "===== live.m3u 头部 ====="
-          head -10 live.m3u
+          echo "===== live_multi.m3u 头部 ====="
+          head -8 live_multi.m3u
           echo
           echo "频道数: $(grep -c '^#EXTINF' live.m3u)"
-          echo "JSON 条目: $(python -c "import json;print(len(json.load(open('channels.json'))))")"
+          echo "多线路条目: $(grep -c '^#EXTINF' live_multi.m3u)"
 
       - name: 提交更新
         run: |
           git config user.name  'iptv-bot'
           git config user.email 'iptv-bot@users.noreply.github.com'
-          git add live.m3u channels.json stats.json
+          git add live.m3u live_multi.m3u live_orig.m3u channels.json stats.json permanent_pool.json
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
             exit 0
           fi
           git commit -m "自动更新 $(date -u '+%Y-%m-%d %H:%M UTC') | $(grep -c '^#EXTINF' live.m3u) 频道"
-          # 推送重试：应对并发运行或远端有新提交的情况
           for i in 1 2 3 4; do
             if git push origin HEAD:main; then
               echo "推送成功（第 $i 次尝试）"
