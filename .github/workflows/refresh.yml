@@ -65,14 +65,16 @@ jobs:
             exit 0
           fi
           git commit -m "自动更新 $(date -u '+%Y-%m-%d %H:%M UTC') | $(grep -c '^#EXTINF' live_orig_single.m3u) 频道"
+          # 并发场景：另一轮可能已经推了新的生成文件。
+          # 用 merge -X ours 而不是 rebase —— rebase 会在 stats.json 这类
+          # 每次都不一样的生成文件上产生内容冲突，导致整个 run 失败。
           for i in 1 2 3 4; do
             if git push origin HEAD:main; then
               echo "推送成功（第 $i 次尝试）"
               exit 0
             fi
             echo "推送被拒，第 $i 次重试…"
-            git fetch origin main
-            git rebase --autostash origin/main || git rebase --abort || true
+            git pull --no-rebase -X ours origin main --no-edit || true
             sleep 5
           done
           echo "推送最终失败"
