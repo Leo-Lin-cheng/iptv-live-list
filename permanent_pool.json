@@ -2,7 +2,19 @@
  "CCTV1": [
   {
    "url": "http://107.150.60.122/live/cctv1hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/720p/cctv1.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://198.204.228.26/live/cctv1hd.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
@@ -11,40 +23,28 @@
   {
    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd",
    "ts": 1796466684
-  },
-  {
-   "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://173.208.212.130:8181/720p/cctv1.m3u8",
-   "ts": 1796466454
-  },
-  {
-   "url": "http://198.204.228.26/live/cctv1hd.m3u8",
-   "ts": 1796465980
   }
  ],
  "CCTV2": [
   {
    "url": "http://107.150.60.122/live//cctv2hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://107.150.60.122/live/cctv2hd.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/cctv2.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv2.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/cctv2hd.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://107.150.60.122/live/cctv2hd.m3u8",
-   "ts": 1796465749
   },
   {
    "url": "http://173.208.212.130:8181/720p/cctv2.m3u8",
@@ -53,64 +53,64 @@
  ],
  "CCTV3": [
   {
-   "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "url": "http://107.150.60.122/live//cctv3hd.m3u8",
+   "ts": 1796467809
   },
   {
-   "url": "http://107.150.60.122/live//cctv3hd.m3u8",
-   "ts": 1796466684
+   "url": "http://107.150.60.122/live/cctv3hd.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/cctv3.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/720p/cctv3.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
    "ts": 1796466684
   },
   {
    "url": "http://173.208.234.146/live/cctv3.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://192.151.150.154/live/cctv3hd.m3u8",
-   "ts": 1796465980
-  },
-  {
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv3_2.m3u8",
-   "ts": 1796465749
   }
  ],
  "CCTV4": [
   {
    "url": "http://107.150.60.122/live/cctv4hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv4.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/cctv4hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "CCTV5": [
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/5/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/cctv5hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv5.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/cctv5.m3u8",
@@ -119,42 +119,46 @@
  ],
  "CCTV5+": [
   {
-   "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0016_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live//cctv5p.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.234.146/live/cctv5p.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
    "ts": 1796466684
   },
   {
    "url": "http://173.208.212.130:8181/720p/cctv5p.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
-   "ts": 1796465980
-  },
-  {
-   "url": "http://107.150.60.122/live/cctv5p.m3u8",
-   "ts": 1796465980
   }
  ],
  "CCTV6": [
   {
    "url": "http://183.11.239.36:808/hls/94/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0006_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live//cctv6hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/1080p/cctv6.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv6.m3u8",
@@ -163,20 +167,24 @@
   {
    "url": "http://107.150.60.122/live/cctv6hd.m3u8",
    "ts": 1796465980
-  },
-  {
-   "url": "https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8",
-   "ts": 1796465749
   }
  ],
  "CCTV7": [
   {
    "url": "http://183.11.239.36:808/hls/25/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://183.129.255.66:8480/hls/8/index.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/cctv7hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/1080p/cctv7.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv7.m3u8",
@@ -185,58 +193,50 @@
   {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009",
    "ts": 1796466684
-  },
-  {
-   "url": "http://183.129.255.66:8480/hls/8/index.m3u8",
-   "ts": 1796466454
-  },
-  {
-   "url": "http://173.208.212.130:8181/1080p/cctv7.m3u8",
-   "ts": 1796465980
   }
  ],
  "CCTV8": [
   {
    "url": "http://107.150.60.122/live//cctv8hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/1080p/cctv8.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv8.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/cctv8k.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009",
    "ts": 1796466684
   },
   {
-   "url": "http://173.208.212.130:8181/1080p/cctv8.m3u8",
-   "ts": 1796466454
-  },
-  {
    "url": "http://173.208.212.130:8181/720p/cctv8.m3u8",
    "ts": 1796466454
-  },
-  {
-   "url": "http://107.150.60.122/live/cctv8hd.m3u8",
-   "ts": 1796465749
   }
  ],
  "CCTV9": [
   {
    "url": "http://107.150.60.122/live//cctv9hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv9.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/cctv9hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv9hd.m3u8?auth=test20251009",
+   "ts": 1796467809
   },
   {
    "url": "http://204.12.221.218:8181/3m1080p/cctv9.m3u8",
@@ -245,28 +245,24 @@
   {
    "url": "http://107.150.60.122/live/cctv9hd.m3u8",
    "ts": 1796466454
-  },
-  {
-   "url": "http://173.208.234.146/live/cctv9.m3u8",
-   "ts": 1796466454
-  },
-  {
-   "url": "http://192.151.150.154/live/cctv9hd.m3u8",
-   "ts": 1796466454
-  },
-  {
-   "url": "http://173.208.212.130:8181/720p/cctv9.m3u8",
-   "ts": 1796465980
   }
  ],
  "CCTV10": [
   {
    "url": "http://58.54.146.106:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live//cctv10hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://107.150.60.122/live/cctv10hd.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/1080p/cctv10.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv10.m3u8",
@@ -275,36 +271,28 @@
   {
    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009",
    "ts": 1796466684
-  },
-  {
-   "url": "http://107.150.60.122/live/cctv10hd.m3u8",
-   "ts": 1796465980
-  },
-  {
-   "url": "http://173.208.212.130:8181/1080p/cctv10.m3u8",
-   "ts": 1796465980
   }
  ],
  "CCTV11": [
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/12/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0011_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live//cctv11hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/1080p/cctv11.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv11.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://173.208.212.130:8181/1080p/cctv11.m3u8",
-   "ts": 1796465980
   },
   {
    "url": "http://107.150.60.122/live/cctv11hd.m3u8",
@@ -314,19 +302,19 @@
  "CCTV12": [
   {
    "url": "http://113.90.154.189:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0012_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live//cctv12hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv12.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/cctv12.m3u8",
@@ -335,48 +323,60 @@
  ],
  "CCTV13": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://61.136.172.236:9901/tsfile/live/0013_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live//cctv13hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/cctv13hd.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8",
-   "ts": 1796465980
   }
  ],
  "CCTV14": [
   {
    "url": "http://58.54.146.106:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0014_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live//cctv14hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "CCTV15": [
   {
+   "url": "http://183.129.255.66:8480/hls/16/index.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://107.150.60.122/live//cctv15hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/1080p/cctv15.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/720p/cctv15.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/cctv15hd.m3u8",
@@ -385,36 +385,24 @@
   {
    "url": "http://173.208.234.146/live/cctv15.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://183.129.255.66:8480/hls/16/index.m3u8",
-   "ts": 1796466454
-  },
-  {
-   "url": "http://173.208.212.130:8181/1080p/cctv15.m3u8",
-   "ts": 1796465980
   }
  ],
  "CCTV16": [
   {
    "url": "http://107.150.60.122/live//cctv16hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/cctv16.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv16.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://198.204.228.26/live/cctv16hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/cctv16hd.m3u8",
@@ -428,19 +416,19 @@
  "CCTV17": [
   {
    "url": "http://107.150.60.122/live//cctv17hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/cctv17.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/cctv17.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/cctv17hd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/cctv17hd.m3u8",
@@ -454,15 +442,19 @@
  "湖南卫视": [
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/hnwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/hnws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.234.146/live/hnws.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/720p/hnws.m3u8",
@@ -476,33 +468,33 @@
  "浙江卫视": [
   {
    "url": "http://183.11.239.36:808/hls/37/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.143.43.2:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "江苏卫视": [
   {
    "url": "http://58.56.162.102:4466/newlive/live/hls/19/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/jswshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/1080p/jsws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/720p/jsws.m3u8",
@@ -512,11 +504,11 @@
  "东方卫视": [
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0107_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
@@ -525,74 +517,74 @@
  ],
  "北京卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000083.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://107.150.60.122/live/bjwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/720p/bjws.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000083.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   }
  ],
  "广东卫视": [
   {
    "url": "http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://107.150.60.122/live/gdwshd.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://173.208.212.130:8181/720p/gdws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.76.248.139/live/bfgd/4200000092.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
+  },
+  {
+   "url": "http://107.150.60.122/live/gdwshd.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://173.208.212.130:8181/720p/gdws.m3u8",
+   "ts": 1796467809
   }
  ],
  "深圳卫视": [
   {
    "url": "http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://120.76.248.139/live/bfgd/4200000100.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/37/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0126_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000100.m3u8",
-   "ts": 1796465980
   }
  ],
  "安徽卫视": [
   {
    "url": "http://183.11.239.36:808/hls/40/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/36/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://49.87.154.246:85/tsfile/live/0130_1.m3u8?key=txiptv",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://58.56.162.102:4466/newlive/live/hls/21/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://124.228.160.3:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -601,12 +593,20 @@
  ],
  "山东卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000099.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/43/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "ts": 1796467809
   },
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0131_1.m3u8",
@@ -615,196 +615,188 @@
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000099.m3u8",
-   "ts": 1796465980
-  },
-  {
-   "url": "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796465749
   }
  ],
  "天津卫视": [
   {
    "url": "http://60.187.246.34:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/tjwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.212.130:8181/720p/tjws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/tjwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "四川卫视": [
   {
    "url": "http://49.66.187.254:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://60.187.246.34:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/scwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/scwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "湖北卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000102.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/46/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0132_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000102.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   }
  ],
  "河南卫视": [
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0139_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.143.43.2:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "辽宁卫视": [
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0121_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "黑龙江卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000095.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/48/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://218.13.170.98:9901/tsfile/live/1006_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/31/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://58.56.162.102:4466/newlive/live/hls/27/live.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000095.m3u8",
-   "ts": 1796465980
   }
  ],
  "陕西卫视": [
   {
    "url": "http://222.71.55.147:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/snwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/snwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "东南卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000483.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://221.226.51.220:50081/newlive/live/hls/20/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0137_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000483.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   }
  ],
  "江西卫视": [
   {
    "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://183.11.239.36:808/hls/44/index.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://61.136.172.236:9901/tsfile/live/0138_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.76.248.139/live/bfgd/4200000098.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
+  },
+  {
+   "url": "http://183.11.239.36:808/hls/44/index.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://61.136.172.236:9901/tsfile/live/0138_1.m3u8",
+   "ts": 1796467809
   }
  ],
  "河北卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/54/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0117_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   }
  ],
  "山西卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000109.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://107.150.60.122/live/sxwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/sxwshd.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000109.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   },
   {
    "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
@@ -814,99 +806,99 @@
  "云南卫视": [
   {
    "url": "http://120.198.95.220:9901/tsfile/live/1007_1.m3u8?key=txiptv",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://183.11.239.36:808/hls/52/index.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.76.248.139/live/bfgd/4200000482.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
+  },
+  {
+   "url": "http://183.11.239.36:808/hls/52/index.m3u8",
+   "ts": 1796467809
+  },
+  {
+   "url": "http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "ts": 1796467809
   }
  ],
  "贵州卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000101.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://61.136.172.236:9901/tsfile/live/0120_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/gzwshd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/gzwshd.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000101.m3u8",
-   "ts": 1796465980
   }
  ],
  "广西卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000116.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/56/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0113_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/gxwshd.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000116.m3u8",
-   "ts": 1796465980
   }
  ],
  "甘肃卫视": [
   {
    "url": "http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://120.76.248.139/live/bfgd/4200000119.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://183.11.239.36:808/hls/119/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000119.m3u8",
-   "ts": 1796465980
   }
  ],
  "青海卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000111.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://107.150.60.122/live/qhws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/qhws.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000111.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   },
   {
    "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
@@ -915,168 +907,168 @@
  ],
  "宁夏卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000118.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/106/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/nxws.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000118.m3u8",
-   "ts": 1796465980
   }
  ],
  "新疆卫视": [
   {
    "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/xjws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "西藏卫视": [
   {
    "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://120.76.248.139/live/bfgd/4200000121.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:85/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/xzws.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000121.m3u8",
-   "ts": 1796465980
   }
  ],
  "内蒙古卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/60/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
-   "ts": 1796465980
   }
  ],
  "吉林卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000097.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/10/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0116_1.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000097.m3u8",
-   "ts": 1796465980
   }
  ],
  "海南卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://183.11.239.36:808/hls/124/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://204.12.221.218:8181/3m1080p/lyws.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   }
  ],
  "重庆卫视": [
   {
    "url": "http://183.11.239.36:808/hls/53/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://61.136.172.236:9901/tsfile/live/0142_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "厦门卫视": [
   {
    "url": "http://183.11.239.36:808/hls/17/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/28/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/xmws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://198.204.228.26/live/xmws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "延边卫视": [
   {
+   "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8",
+   "ts": 1796467809
+  },
+  {
    "url": "http://gmxw.7766.org:808/hls/15/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://stream2.jlntv.cn/jlyb/sd/live.m3u8",
-   "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   },
   {
    "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
@@ -1086,119 +1078,113 @@
  "三沙卫视": [
   {
    "url": "http://183.11.239.36:808/hls/76/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
-   "ts": 1796466684
-  }
- ],
- "东方卫视4K": [
-  {
-   "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "兵团卫视": [
   {
    "url": "http://183.11.239.36:808/hls/7/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/btws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://192.151.150.154/live/btws.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "农林卫视": [
   {
    "url": "http://110.72.84.44:808/hls/18/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://110.72.84.47:808/hls/18/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://110.72.84.64:808/hls/18/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.76.248.139/live/bfgd/4200000122.m3u8",
-   "ts": 1796465980
+   "ts": 1796467809
   }
  ],
  "南方卫视": [
   {
    "url": "http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "安多卫视": [
   {
    "url": "http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "康巴卫视": [
   {
    "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "海峡卫视": [
   {
    "url": "http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://8.138.7.223/tv/xxqg1.php?id=hxws",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "苏州4K": [
   {
    "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "香港卫视": [
   {
    "url": "https://piccpndks.v.kcdnvip.com/audio/xianggangweishi_2.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "南国都市": [
   {
    "url": "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://r.jdshipin.com/nWaZO",
@@ -1208,37 +1194,37 @@
  "广东新闻": [
   {
    "url": "http://183.237.95.108:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.62.8.58:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://xhyx.gz.cn:1698/hls/63/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/gdxw.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "广东民生": [
   {
    "url": "http://120.238.94.82:9901/tsfile/live/1011_1.m3u8?key=txiptv",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.11.239.36:808/hls/18/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.237.95.108:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.62.8.58:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.87.19.109:80/PLTV/88888973/224/3221225720/10000100000000060000000000334144_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3x4W8LfloN3W92DrvXeW/EDwWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601",
@@ -1248,15 +1234,19 @@
  "广东珠江": [
   {
    "url": "http://121.9.14.195:50085/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.11.239.36:808/hls/83/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://218.13.139.26:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
+   "ts": 1796467809
   },
   {
    "url": "http://107.150.60.122/live/gdzj.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://173.208.234.146/live/gdzj.m3u8",
@@ -1270,25 +1260,25 @@
  "广州影视": [
   {
    "url": "http://xhyx.gz.cn:1698/hls/93/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "广州新闻": [
   {
    "url": "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://xhyx.gz.cn:1698/hls/6/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c2132074132a83&txTime=18d00acf487",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d217bd6cf85c93e3b47b96504cd2dc1c&txTime=18e6ff29019",
@@ -1298,19 +1288,19 @@
  "广州综合": [
   {
    "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e381ab098841a0badbf7e11f24143cf7&txTime=18e6ff43701",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487",
@@ -1320,101 +1310,101 @@
  "汕头综合": [
   {
    "url": "http://xhyx.gz.cn:1698/hls/59/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "汕尾文化生活": [
   {
    "url": "http://xhyx.gz.cn:1698/hls/61/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "汕尾新闻综合": [
   {
    "url": "https://iswtv.swrtv.com/live/xwzhpd.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "深圳电视剧频道": [
   {
    "url": "http://183.11.239.36:808/hls/141/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "天元围棋": [
   {
    "url": "http://204.12.221.218:8181/3m1080p/gztywq.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "天津体育": [
   {
    "url": "http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "劲爆体育": [
   {
    "url": "http://120.238.94.82:9901/tsfile/live/1086_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "广东体育": [
   {
    "url": "http://120.238.94.82:9901/tsfile/live/1012_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.11.239.36:808/hls/2/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://218.13.170.98:9901/tsfile/live/0019_1.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "辽宁体育": [
   {
-   "url": "http://dassby.qqff.top:99/live/辽宁体育/index.m3u8",
-   "ts": 1796466684
+   "url": "http://120.76.248.139/live/bfgd/4200000611.m3u8",
+   "ts": 1796467809
   },
   {
-   "url": "http://120.76.248.139/live/bfgd/4200000611.m3u8",
-   "ts": 1796465980
+   "url": "http://dassby.qqff.top:99/live/辽宁体育/index.m3u8",
+   "ts": 1796467809
   }
  ],
  "风云足球": [
   {
    "url": "http://111.61.236.247:9081/hls/58/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.238.84.45:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
+  },
+  {
+   "url": "http://120.76.248.139/live/bfgd/4200000225.m3u8",
+   "ts": 1796467809
   },
   {
    "url": "http://183.11.239.36:808/hls/133/index.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://dassby.qqff.top:99/live/风云足球/index.m3u8",
    "ts": 1796466684
-  },
-  {
-   "url": "http://120.76.248.139/live/bfgd/4200000225.m3u8",
-   "ts": 1796465980
   },
   {
    "url": "http://107.150.60.122/live/fyzq.m3u8",
@@ -1424,53 +1414,53 @@
  "TVB翡翠台": [
   {
    "url": "http://cc.123.rr.kg/163189/hlfct",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "东森新闻": [
   {
    "url": "http://4gtv.cnlive.club/channel/n5ca63a3a/index.m3u8?q=1782639885837",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://50.7.233.114:8278/ettvnews/playlist.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "中天新闻": [
   {
    "url": "http://111.0.115.129:8081/live/000ztxw.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://111.0.115.129:8081/live/222ztxw.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://50.7.233.114:8278/ctinews/playlist.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ],
  "凤凰资讯": [
   {
    "url": "http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://183.236.161.115:8960/live1171.m3u8",
-   "ts": 1796466684
+   "ts": 1796467809
   },
   {
    "url": "http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "ts": 1796466684
+   "ts": 1796467809
   }
  ]
 }
