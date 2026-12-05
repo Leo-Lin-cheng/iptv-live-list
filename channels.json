@@ -256,7 +256,7 @@
    "http://183.11.239.36:808/hls/37/index.m3u8",
    "http://61.143.43.2:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-   "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8"
+   "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
   ]
  },
  {
@@ -341,6 +341,7 @@
   "number": "027",
   "uris": [
    "http://183.11.239.36:808/hls/43/index.m3u8",
+   "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://221.226.51.220:50081/newlive/live/hls/34/live.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0131_1.m3u8",
    "http://61.136.172.236:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0"
