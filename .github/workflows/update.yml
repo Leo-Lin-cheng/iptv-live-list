@@ -41,6 +41,7 @@ jobs:
           MAX_URIS: '4'
         run: |
           python scripts/flatten3.py
+          python scripts/dedup_orig.py
 
       - name: 显示结果
         run: |
@@ -57,7 +58,7 @@ jobs:
         run: |
           git config user.name  'iptv-bot'
           git config user.email 'iptv-bot@users.noreply.github.com'
-          git add live.m3u live_multi.m3u live_orig.m3u channels.json stats.json permanent_pool.json
+          git add live.m3u live_multi.m3u live_orig.m3u live_orig_single.m3u channels.json stats.json permanent_pool.json
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
             exit 0
