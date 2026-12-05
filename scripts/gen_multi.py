@@ -1,7 +1,9 @@
 """从 channels.json 生成多线路 m3u（同名条目，依赖 my-tv 的自动合并）"""
 import json, os
 
-os.chdir("E:/20261204_智能电视免费直播项目/iptv-cloud")
+# 兼容本地与 CI：用脚本位置推导仓库根目录
+HERE = os.path.dirname(os.path.abspath(__file__))
+os.chdir(os.path.dirname(HERE))
 d = json.load(open('channels.json', encoding='utf-8'))
 
 lines = ['#EXTM3U']
