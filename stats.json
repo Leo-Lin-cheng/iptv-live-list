@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-05 02:29:13 UTC",
+  "generated_at": "2026-12-05 05:52:45 UTC",
   "pools": [
     "CCSH",
     "vbskycn",
     "Guovin"
   ],
-  "channels_in_pool": 1268,
-  "channels_output": 434,
-  "channels_with_permanent": 434,
-  "permanent_pool_size": 734,
+  "channels_in_pool": 90,
+  "channels_output": 81,
+  "channels_with_permanent": 81,
+  "permanent_pool_size": 268,
   "uris_distribution": {
-    "1": 233,
-    "2": 126,
-    "3": 51,
-    "4": 24
+    "1": 13,
+    "2": 11,
+    "3": 15,
+    "4": 42
   },
-  "total_uris": 734,
+  "total_uris": 248,
   "key_channels_present": [
     "CCTV1",
     "CCTV2",
@@ -26,6 +26,7 @@
     "CCTV6",
     "CCTV7",
     "CCTV8",
+    "CCTV9",
     "CCTV10",
     "CCTV11",
     "CCTV12",
@@ -37,13 +38,11 @@
     "湖南卫视",
     "浙江卫视",
     "江苏卫视",
+    "东方卫视",
     "北京卫视",
     "广东卫视"
   ],
-  "key_channels_missing": [
-    "CCTV9",
-    "东方卫视"
-  ],
+  "key_channels_missing": [],
   "key_channels_with_permanent": [
     "CCTV1",
     "CCTV2",
@@ -54,6 +53,7 @@
     "CCTV6",
     "CCTV7",
     "CCTV8",
+    "CCTV9",
     "CCTV10",
     "CCTV11",
     "CCTV12",
@@ -65,8 +65,9 @@
     "湖南卫视",
     "浙江卫视",
     "江苏卫视",
+    "东方卫视",
     "北京卫视",
     "广东卫视"
   ],
-  "runtime_seconds": 965.9
+  "runtime_seconds": 164.7
 }

@@ -39,7 +39,7 @@ CURL = shutil.which('curl') or ''
 OUT_DIR = os.environ.get('OUT_DIR', '.')
 WORKERS = int(os.environ.get('WORKERS', '48'))
 SEG_TIMEOUT = int(os.environ.get('SEG_TIMEOUT', '8'))
-MAX_TRY_PER_CH = int(os.environ.get('MAX_TRY_PER_CH', '4'))
+MAX_TRY_PER_CH = int(os.environ.get('MAX_TRY_PER_CH', '8'))
 MAX_URIS = int(os.environ.get('MAX_URIS', '4'))
 POOL_FILE = os.path.join(OUT_DIR, 'permanent_pool.json')
 POOL_MAX_AGE = int(os.environ.get('POOL_MAX_AGE', str(7 * 24 * 3600)))   # 池子保留 7 天
@@ -67,7 +67,57 @@ SAT_ORDER = ['湖南卫视', '浙江卫视', '江苏卫视', '东方卫视', '�
              '青海卫视', '宁夏卫视', '新疆卫视', '西藏卫视', '内蒙古卫视',
              '吉林卫视', '海南卫视', '重庆卫视', '厦门卫视', '延边卫视']
 
-SKIP_GROUPS = {'更新时间', '港澳台', '游戏频道', 'MTV'}
+# —— 精确白名单（用户 2026-12-05 指定）——
+# 央视只留主台（排除 CETV/CGTN/付费专题/4K8K）
+CCTV_MAIN = {f'CCTV{i}' for i in range(1, 18)} | {'CCTV5+'}
+# 体育只留实测可播的 4 个
+SPORTS_KEEP = {'劲爆体育', '天元围棋', '广东体育', '天津体育'}
+# 港澳台只留 4 个
+HKMOTW_KEEP = {'TVB翡翠台', '凤凰资讯', '东森新闻', '中天新闻'}
+# 足球频道（由 football_extra.json 注入）
+FOOTBALL_KEEP = set()
+
+
+def canon(name):
+    """统一 CCTV 命名：CCTV-1 → CCTV1，避免同名重复"""
+    n = (name or '').strip()
+    if n.upper().startswith('CCTV-'):
+        n = 'CCTV' + n[5:]
+    return n
+
+
+# 分组级白名单（只剩这两类按分组收）
+GROUP_WHITELIST = [
+    ('卫视',   ('卫视',)),
+    ('广东',   ('广东',)),
+]
+
+
+def match_group(raw):
+    """分组级白名单，返回标签或 None"""
+    for label, kws in GROUP_WHITELIST:
+        if any(k in raw for k in kws):
+            return label
+    return None
+
+
+def select(name, raw_group):
+    """总选择逻辑：返回 (标签, 规范名) 或 (None, None)"""
+    n = canon(name)
+    if not n:
+        return None, None
+    if n in FOOTBALL_KEEP:
+        return '足球', n
+    if n in CCTV_MAIN:
+        return '央视', n
+    if n in SPORTS_KEEP:
+        return '体育', n
+    if n in HKMOTW_KEEP:
+        return '港澳台', n
+    lbl = match_group(raw_group)
+    if lbl:
+        return lbl, n
+    return None, None
 
 # 判定「临时型」地址的特征：带时间戳或一次性签名
 TEMP_PATTERNS = [
@@ -178,14 +228,14 @@ def parse_pool_text(text):
             name = m2.group(1).strip()
         grp = re.search(r'group-title="([^"]*)"', ln)
         group = grp.group(1).strip() if grp else ''
-        if group in SKIP_GROUPS or not name:
+        # 精确白名单：央视主台 / 指定体育 / 指定港澳台 / 卫视 / 广东 / 足球
+        lbl, cname = select(name, group)
+        if not lbl or not cname:
             continue
         logo = re.search(r'tvg-logo="([^"]*)"', ln)
-        rec = out.setdefault(name, {'group': group, 'logo': '', 'urls': set()})
+        rec = out.setdefault(cname, {'group': lbl, 'logo': '', 'urls': set()})
         if not rec['logo'] and logo:
             rec['logo'] = logo.group(1).strip()
-        if not rec['group'] and group:
-            rec['group'] = group
         rec['urls'].add(u)
     return out
 
@@ -233,16 +283,18 @@ def geo_lookup(ips):
 
 
 def norm_group(g, name):
+    """归一化分组名到白名单标签"""
+    lbl = match_group(g)
+    if lbl:
+        return lbl
     if name in CCTV_ORDER:
         return '央视'
     if name in SAT_ORDER or name.endswith('卫视'):
         return '卫视'
-    for kw, label in ((('央视',), '央视'), (('卫视',), '卫视'), (('电影',), '电影'),
-                      (('电视剧',), '电视剧'), (('体育',), '体育'),
-                      (('儿童', '少儿'), '少儿')):
-        if any(k in g for k in kw):
-            return label
     return g or '其他'
+
+
+GROUP_ORDER = ['央视', '卫视', '广东', '体育', '足球', '港澳台']
 
 
 def sort_key(name, group):
@@ -250,11 +302,9 @@ def sort_key(name, group):
         return (0, CCTV_ORDER.index(name), name)
     if name in SAT_ORDER:
         return (1, SAT_ORDER.index(name), name)
-    if '央视' in group:
-        return (2, 999, name)
-    if '卫视' in group:
-        return (3, 999, name)
-    return (4, 999, name)
+    gi = GROUP_ORDER.index(group) if group in GROUP_ORDER else 99
+    # 央视在 CCTV_ORDER 之外的也排前
+    return (2, gi * 1000 + (999 if gi != 0 else 500), name)
 
 
 def load_pool():
@@ -267,6 +317,19 @@ def load_pool():
 
 def main():
     t0 = time.time()
+
+    # 注入足球频道白名单（由 football_extra.json 提供：{频道名: 地址}）
+    global FOOTBALL_KEEP
+    try:
+        fe = json.load(open('football_extra.json', encoding='utf-8'))
+        if isinstance(fe, dict):
+            FOOTBALL_KEEP = set(fe.keys())
+        elif isinstance(fe, list):
+            FOOTBALL_KEEP = {x['name'] for x in fe if x.get('name')}
+        log(f'[0/7] 足球频道白名单: {len(FOOTBALL_KEEP)} 个')
+    except Exception:
+        FOOTBALL_KEEP = set()
+
     pool = load_pool()
     now = int(time.time())
     log(f'[1/7] 加载永久地址池: {len(pool)} 个频道有历史地址')

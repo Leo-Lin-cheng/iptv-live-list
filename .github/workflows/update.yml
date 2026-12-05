@@ -37,7 +37,7 @@ jobs:
         env:
           WORKERS: '56'
           SEG_TIMEOUT: '8'
-          MAX_TRY_PER_CH: '4'
+          MAX_TRY_PER_CH: '8'
           MAX_URIS: '4'
         run: |
           python scripts/flatten3.py
