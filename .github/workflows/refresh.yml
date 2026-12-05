@@ -1,10 +1,12 @@
 name: 更新直播源
 
+# 触发方式：只保留手动/workflow_dispatch。
+# 为什么不用 on.schedule：实测本账号的 GitHub 定时触发整体失效
+# （12 小时仅 1 次；新建最简测试仓库 26 分钟内 */5 应触发 5 次、实际 0 次）。
+# 现有触发方是电视上的 Kodi 插件 service.iptv.refresh，每 30 分钟调一次本 workflow 的
+# dispatches 接口（距上次不足 25 分钟则跳过，避免风控）。
+
 on:
-  schedule:
-    # 每 10 分钟一次（单次运行约 3 分钟，占空比低）。
-    # 验证阶段先用短间隔，确认能自动跑通后再拉长。
-    - cron: '*/10 * * * *'
   workflow_dispatch:
 
 concurrency:
@@ -15,9 +17,9 @@ permissions:
   contents: write
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 40
 
     steps:
       - name: 拉取仓库
@@ -34,37 +36,35 @@ jobs:
           python -V
           date -u
 
-      - name: 合并多源池并验证（永久型地址优先）
+      - name: 构建播放列表
         env:
           WORKERS: '56'
           SEG_TIMEOUT: '8'
           MAX_TRY_PER_CH: '8'
+          PRIORITY_TRIES: '14'
           MAX_URIS: '4'
-        run: |
-          python scripts/flatten3.py
-          python scripts/dedup_orig.py
+        run: python build.py
 
       - name: 显示结果
         run: |
           echo "===== stats.json ====="
           cat stats.json
           echo
-          echo "===== live_multi.m3u 头部 ====="
-          head -8 live_multi.m3u
-          echo
-          echo "频道数: $(grep -c '^#EXTINF' live.m3u)"
-          echo "多线路条目: $(grep -c '^#EXTINF' live_multi.m3u)"
+          for f in live_orig_single.m3u live_orig.m3u live.m3u; do
+            echo "$f: $(grep -c '^#EXTINF' $f 2>/dev/null || echo 0) 条目"
+          done
 
       - name: 提交更新
         run: |
           git config user.name  'iptv-bot'
           git config user.email 'iptv-bot@users.noreply.github.com'
-          git add live.m3u live_multi.m3u live_orig.m3u live_orig_single.m3u channels.json stats.json permanent_pool.json
+          git add live.m3u live_orig.m3u live_orig_single.m3u \
+                  channels.json stats.json permanent_pool.json
           if git diff --staged --quiet; then
             echo "内容无变化，跳过提交"
             exit 0
           fi
-          git commit -m "自动更新 $(date -u '+%Y-%m-%d %H:%M UTC') | $(grep -c '^#EXTINF' live.m3u) 频道"
+          git commit -m "自动更新 $(date -u '+%Y-%m-%d %H:%M UTC') | $(grep -c '^#EXTINF' live_orig_single.m3u) 频道"
           for i in 1 2 3 4; do
             if git push origin HEAD:main; then
               echo "推送成功（第 $i 次尝试）"

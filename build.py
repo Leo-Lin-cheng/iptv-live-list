@@ -1,26 +1,33 @@
 #!/usr/bin/env python3
 """
-IPTV 直播源云端处理 v3 —— 抗过期版
+IPTV 直播源构建脚本（唯一入口）
 
-v2 的致命问题：GitHub 定时任务不可靠（12小时只跑1次），
-列表里的鉴权地址寿命约 2 小时 → 一旦停更就全灭。
-
-v3 的三项改进：
-  1. 【永久型地址优先】识别并优先使用不带时间戳鉴权的地址（永不失效）。
-     常见类型：
-       - 永久:  http://x/y.m3u8            （无参数）
-       - 永久:  ...?key=txiptv&playlive=1&authid=0   （key 是固定串）
-       - 临时:  ...?jsbt=<时间戳>&jsbk=<签名>
-       - 临时:  ...?u=<ip>&t=<时间戳>&k=<签名>
-       - 临时:  ...?_upt=<时间戳>
-  2. 【永久地址池】跨轮次保存已验证的永久地址，源池波动时仍能兜底。
-  3. 【输出多代线路】每频道最多 4 条：永久型在前、临时型在后。
+做四件事：
+  1. 合并多个公开源池（CCSH / vbskycn / Guovin）
+  2. 精确白名单过滤：央视主台 / 卫视 / 广东 / 指定体育 / 指定港澳台 / 足球
+  3. 逐条验证（跟随 302 → 拉清单 → 验证分片首字节 0x47）
+  4. 输出播放列表 + 元数据
 
 输出：
-  live.m3u        每频道 1 条（永久型优先）
-  live_multi.m3u  每频道最多 4 条（同名条目，播放器自动合并/切换）
-  channels.json   结构化数据
-  stats.json      统计
+  live_orig_single.m3u  每频道 1 条「原始地址」——给 Kodi（★主交付，永不过期）
+  live_orig.m3u         每频道多条的原始地址——给能跟 302 的播放器
+  live.m3u              每频道 1 条「解析后地址」——给不能跟 302 的播放器（约 2 小时寿命）
+  channels.json         结构化元数据
+  stats.json            本次构建统计
+  permanent_pool.json   永久地址池（跨轮复用）
+
+关键概念：
+  「原始地址」= 源池里写的地址，每次请求时源站现场签发新签名 → 不会因时间失效
+  「解析后地址」= 跟随 302 得到的最终地址，带时间戳签名 → 约 2 小时后 403
+  所以能处理跨主机 302 的播放器（Kodi/VLC/ffmpeg）应订阅 live_orig*；
+  不能的（ExoPlayer 内核）只能用 live.m3u，且必须靠频繁刷新维持。
+
+环境变量：
+  WORKERS         并发数（默认 56）
+  MAX_TRY_PER_CH  每频道最多尝试线路数（默认 8）
+  PRIORITY_TRIES  重点频道重试上限（默认 14）
+  MAX_URIS        每频道最多保留线路数（默认 4）
+  SEG_TIMEOUT     分片超时秒数（默认 8）
 """
 import os
 import re
@@ -482,9 +489,12 @@ def main():
     log('[5/7] 生成输出')
     ordered = sorted(results.items(), key=lambda kv: sort_key(kv[0], kv[1][0]['group']))
 
-    m3u = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
-    multi = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
-    orig_m3u = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
+    # 注意：不要在 m3u 头里写 x-tvg-url。
+    # 该 EPG 地址在移动宽带电视上连不通，Kodi 会重试 3 次 × 32 秒，
+    # 把启动时间从 13 秒拖到 108 秒。节目单由 Kodi 内置源提供即可。
+    m3u = ['#EXTM3U']
+    orig_m3u = ['#EXTM3U']
+    orig_single = ['#EXTM3U']
     js, new_pool = [], {}
     chno = 1
     n_perm_ch = 0
@@ -502,10 +512,10 @@ def main():
                    f'tvg-logo="{rec["logo"]}" group-title="{group}",{name}')
         m3u.append(best['url'])
 
-        for g in good:
-            multi.append(f'#EXTINF:-1 tvg-chno="{chno}" tvg-name="{name}" '
-                         f'tvg-logo="{rec["logo"]}" group-title="{group}",{name}')
-            multi.append(g['url'])
+        # 单条原始地址版：Kodi / PVR IPTV Simple 用（每频道一个条目，避免同名重复）
+        orig_single.append(f'#EXTINF:-1 tvg-chno="{chno}" tvg-name="{name}" '
+                           f'tvg-logo="{rec["logo"]}" group-title="{group}",{name}')
+        orig_single.append(best['orig'])
 
         # 原始地址版：不经 302 展开，每次请求时由源站现场签发新签名 → 永不过期
         # 供能正确处理跨主机跳转的播放器（VLC / ffmpeg 内核）使用
@@ -535,8 +545,8 @@ def main():
 
     os.makedirs(OUT_DIR, exist_ok=True)
     for fn, content in (('live.m3u', m3u),
-                        ('live_multi.m3u', multi),
-                        ('live_orig.m3u', orig_m3u)):
+                        ('live_orig.m3u', orig_m3u),
+                        ('live_orig_single.m3u', orig_single)):
         with open(os.path.join(OUT_DIR, fn), 'w', encoding='utf-8', newline='\n') as f:
             f.write('\n'.join(content) + '\n')
     with open(os.path.join(OUT_DIR, 'channels.json'), 'w', encoding='utf-8') as f:

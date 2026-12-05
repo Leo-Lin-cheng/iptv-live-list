@@ -1,7 +1,9 @@
-run_local.log
+# 运行日志与临时产物（不提交）
+*.log
+run_*.log
+mirror_*.m3u
 __pycache__/
 *.pyc
-mirror_*.m3u
+
+# 本地调试脚本（不属于交付物）
 check_mirrors.py
-run2.log
-run_*.log
