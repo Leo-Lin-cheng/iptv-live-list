@@ -1,0 +1,24 @@
+name: cron-selftest
+
+# 目的：只验证「GitHub 的 schedule 到底能不能按短间隔触发」
+# 这个 job 只 echo 时间就结束（约 10 秒），不跑任何真实管线，不消耗有价值的时间。
+# 验证完可以删除。
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: 记录触发时间
+        run: |
+          echo "UTC   : $(date -u '+%Y-%m-%d %H:%M:%S')"
+          echo "本地  : $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')"
+          echo "事件  : ${{ github.event_name }}"
