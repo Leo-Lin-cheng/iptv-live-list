@@ -4,3 +4,4 @@ __pycache__/
 mirror_*.m3u
 check_mirrors.py
 run2.log
+run_*.log
