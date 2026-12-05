@@ -296,7 +296,7 @@
   "name": "广东卫视",
   "title": "广东卫视",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/广东卫视.png",
-  "number": "024",
+  "number": "023",
   "uris": [
    "http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://107.150.55.138:88/applive/102.m3u8?u=120.87.243.59&t=1796449886&k=165eed4d1440d8566623400e6df738ab&a=tvzb0006"
@@ -307,7 +307,7 @@
   "name": "深圳卫视",
   "title": "深圳卫视",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/深圳卫视.png",
-  "number": "025",
+  "number": "024",
   "uris": [
    "http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://221.226.51.220:50081/newlive/live/hls/37/live.m3u8",
@@ -320,7 +320,7 @@
   "name": "安徽卫视",
   "title": "安徽卫视",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/安徽卫视.png",
-  "number": "026",
+  "number": "025",
   "uris": [
    "http://124.228.160.3:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://183.11.239.36:808/hls/40/index.m3u8",
@@ -333,7 +333,7 @@
   "name": "山东卫视",
   "title": "山东卫视",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/山东卫视.png",
-  "number": "027",
+  "number": "026",
   "uris": [
    "http://183.11.239.36:808/hls/43/index.m3u8",
    "http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -346,7 +346,7 @@
   "name": "天津卫视",
   "title": "天津卫视",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/天津卫视.png",
-  "number": "028",
+  "number": "027",
   "uris": [
    "http://60.187.246.34:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://107.150.55.138:88/applive/102.m3u8?u=120.87.243.59&t=1796449845&k=fa0195bf31810d19fdf51a65835951c7&a=tvzb0006",
@@ -359,7 +359,7 @@
   "name": "四川卫视",
   "title": "四川卫视",
   "logo": "https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/四川卫视.png",
-  "number": "029",
+  "number": "028",
   "uris": [
    "http://49.66.187.254:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
    "http://60.187.246.34:85/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0",
