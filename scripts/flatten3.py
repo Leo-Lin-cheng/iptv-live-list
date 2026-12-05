@@ -40,6 +40,8 @@ OUT_DIR = os.environ.get('OUT_DIR', '.')
 WORKERS = int(os.environ.get('WORKERS', '48'))
 SEG_TIMEOUT = int(os.environ.get('SEG_TIMEOUT', '8'))
 MAX_TRY_PER_CH = int(os.environ.get('MAX_TRY_PER_CH', '8'))
+# 重点频道（央视主台/指定港澳台/足球/指定体育）重试上限，尽量保下来
+PRIORITY_TRIES = int(os.environ.get('PRIORITY_TRIES', '14'))
 MAX_URIS = int(os.environ.get('MAX_URIS', '4'))
 POOL_FILE = os.path.join(OUT_DIR, 'permanent_pool.json')
 POOL_MAX_AGE = int(os.environ.get('POOL_MAX_AGE', str(7 * 24 * 3600)))   # 池子保留 7 天
@@ -67,7 +69,31 @@ SAT_ORDER = ['湖南卫视', '浙江卫视', '江苏卫视', '东方卫视', '�
              '青海卫视', '宁夏卫视', '新疆卫视', '西藏卫视', '内蒙古卫视',
              '吉林卫视', '海南卫视', '重庆卫视', '厦门卫视', '延边卫视']
 
-# —— 精确白名单（用户 2026-12-05 指定）——
+# —— 模糊匹配映射（上游经常改名，精确匹配会漏）——
+# 格式：显示名 -> (所属分组, 关键词列表)
+FUZZY_MAP = [
+    ('TVB翡翠台', '港澳台', ('翡翠台',)),
+    ('凤凰资讯', '港澳台', ('凤凰资讯', '鳳凰資訊')),
+    ('中天新闻', '港澳台', ('中天新闻', '中天新聞')),   # 源池里常叫「中天新闻台」
+    ('东森新闻', '港澳台', ('东森新闻', '東森新聞')),
+    ('风云足球', '足球',   ('风云足球', '風雲足球')),
+    ('劲爆体育', '足球',   ('劲爆体育',)),
+    ('广东体育', '足球',   ('广东体育',)),
+    ('辽宁体育', '足球',   ('辽宁体育',)),
+    ('CCTV5+',   '足球',   ('CCTV5+', 'CCTV-5+', 'CCTV5P')),
+    ('天元围棋', '体育',   ('天元围棋',)),
+    ('天津体育', '体育',   ('天津体育',)),
+]
+
+
+def fuzzy_select(name):
+    """按关键词模糊匹配，返回 (显示名, 分组) 或 (None, None)"""
+    if not name:
+        return None, None
+    for disp, grp, kws in FUZZY_MAP:
+        if any(k in name for k in kws):
+            return disp, grp
+    return None, None
 # 央视只留主台（排除 CETV/CGTN/付费专题/4K8K）
 CCTV_MAIN = {f'CCTV{i}' for i in range(1, 18)} | {'CCTV5+'}
 # 体育只留实测可播的 4 个
@@ -106,14 +132,17 @@ def select(name, raw_group):
     n = canon(name)
     if not n:
         return None, None
-    if n in FOOTBALL_KEEP:
-        return '足球', n
+
+    # 1) 模糊映射优先（解决上游改名：中天新闻↔中天新闻台 等）
+    disp, grp = fuzzy_select(n)
+    if disp:
+        return grp, disp
+
+    # 2) 央视主台
     if n in CCTV_MAIN:
         return '央视', n
-    if n in SPORTS_KEEP:
-        return '体育', n
-    if n in HKMOTW_KEEP:
-        return '港澳台', n
+
+    # 3) 分组级白名单（卫视 / 广东）
     lbl = match_group(raw_group)
     if lbl:
         return lbl, n
@@ -179,6 +208,28 @@ def http_get(url, timeout=10, headers=None, rng=None):
         return b'', url, e.code
     except Exception:
         return b'', url, 0
+
+
+# 源池镜像前缀（raw.githubusercontent 在 GitHub Actions / 本机高频请求下会瞬时返回 0 字节）
+POOL_MIRROR_PREFIXES = ['', 'https://gh-proxy.com/', 'https://ghproxy.net/']
+
+
+def fetch_pool_robust(url, tries=3):
+    """
+    抓源池：3 个镜像 × 每个 3 次重试。
+    返回解码后的文本；全部失败返回空串。
+
+    为什么必须这样：raw.githubusercontent 会间歇性返回 0 字节（限流），
+    一旦 CCSH 抓空，只在它里面有的频道（如东森新闻/中天新闻/辽宁体育）会整批消失。
+    """
+    import time as _t
+    for prefix in POOL_MIRROR_PREFIXES:
+        for attempt in range(tries):
+            body, _, st = http_get(prefix + url, 60)
+            if body and len(body) > 5000 and b'#EXTM3U' in body[:400]:
+                return body.decode('utf-8', 'replace')
+            _t.sleep(1 + attempt)
+    return ''
 
 
 def verify(url):
@@ -283,7 +334,12 @@ def geo_lookup(ips):
 
 
 def norm_group(g, name):
-    """归一化分组名到白名单标签"""
+    """归一化分组名——select() 已分配好的白名单标签直接沿用"""
+    if g in GROUP_ORDER:
+        return g
+    disp, grp = fuzzy_select(name)
+    if disp:
+        return grp
     lbl = match_group(g)
     if lbl:
         return lbl
@@ -337,10 +393,9 @@ def main():
     log(f'[2/7] 拉取 {len(POOLS)} 个源池')
     merged = {}
     for label, url in POOLS:
-        body, _, st = http_get(url, 60)
-        txt = body.decode('utf-8', 'replace') if body else ''
-        if '#EXTM3U' not in txt[:400]:
-            log(f'  ✗ {label:10s} 失败(status={st})')
+        txt = fetch_pool_robust(url)
+        if not txt:
+            log(f'  ✗ {label:10s} 失败（3 次重试 + 3 个镜像均无效）')
             continue
         ch = parse_pool_text(txt)
         for name, rec in ch.items():
@@ -393,8 +448,12 @@ def main():
         cand.sort(key=lambda x: (x[0], x[1], x[2]))
 
         good, tried, seen = [], 0, set()
+        # 重点频道（央视主台/指定港澳台/足球/指定体育）加大重试，尽量保下来
+        tries_cap = PRIORITY_TRIES if (name in CCTV_MAIN or name in HKMOTW_KEEP
+                                       or name in FOOTBALL_KEEP or name in SPORTS_KEEP) \
+            else MAX_TRY_PER_CH
         for prio, _, u, h, cc in cand:
-            if tried >= MAX_TRY_PER_CH or len(good) >= MAX_URIS:
+            if tried >= tries_cap or len(good) >= MAX_URIS:
                 break
             tried += 1
             ok, final, perm, why = verify(u)
